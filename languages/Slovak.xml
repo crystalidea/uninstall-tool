@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageStrings version="3.8.0" LangID="1051" Author="MAD &amp; Peetey + kubalav">
     <MainMenu>
         <mnuFile>&amp;Súbor</mnuFile>
@@ -7,7 +7,7 @@
         <mnuAction>&amp;Akcia</mnuAction>
         <mnuActionUninstall>&amp;Odinštalovať…</mnuActionUninstall>
         <mnuActionModify>&amp;Upraviť…</mnuActionModify>
-        <mnuActionDelete>&amp;Násilné odinštalovanie</mnuActionDelete>
+        <mnuActionDelete>&amp;Násilne odinštalovať</mnuActionDelete>
         <mnuActionDeleteBatch>&amp;Hromadné násilné odinštalovanie</mnuActionDeleteBatch>
         <mnuActionRemoveEntry>O&amp;dstrániť záznam</mnuActionRemoveEntry>
         <mnuActionRemoveEntryBatch>Hromadne odstrániť &amp;záznamy</mnuActionRemoveEntryBatch>
@@ -51,6 +51,7 @@
         <mnuHelpCheckForUpdates>&amp;Skontrolovať aktualizácie…</mnuHelpCheckForUpdates>
         <mnuHelpAbout>&amp;O programe…</mnuHelpAbout>
     </MainMenu>
+
     <ListCtrl>
         <columnProgramName>Názov programu</columnProgramName>
         <columnSize>Veľkosť</columnSize>
@@ -75,6 +76,7 @@
         <staticNoStartupItemsTip>Môžete manuálne &lt;a&gt;pridať nový program&lt;/a&gt;</staticNoStartupItemsTip>
         <mark32bitItem>(32-bit)</mark32bitItem>
     </ListCtrl>
+
     <ToolBar>
         <btnUninstaller>Odinštalátor</btnUninstaller>
         <btnUninstallerToolTip>Odinštalovať existujúce programy alebo inštalovať a zaznamenať nový softvér</btnUninstallerToolTip>
@@ -87,6 +89,7 @@
         <btnHelp>Pomocník</btnHelp>
         <btnHelpToolTip>Zobraziť pomocníka online</btnHelpToolTip>
     </ToolBar>
+
     <SecondaryToolbar>
         <btnApps>Aplikácie</btnApps>
         <btnAppsToolTip>Aplikácie</btnAppsToolTip>
@@ -101,10 +104,11 @@
         <btnInstallAndTrace>Inštalovať a zaznamenať</btnInstallAndTrace>
         <btnInstallAndTraceTooltip>Nainštalovať nový program a zaznamenať všetky zmeny v súborovom systéme a registroch</btnInstallAndTraceTooltip>
     </SecondaryToolbar>
+
     <ExplorerBar>
         <itemUninstallIt>Odinštalovať</itemUninstallIt>
         <itemModifyIt>Zmeniť</itemModifyIt>
-        <itemDelete>Násilné odstránenie všetkých stôp</itemDelete>
+        <itemDelete>Násilne odstrániť všetky stopy</itemDelete>
         <itemBatchDelete>Hromadné násilné odstránenie všetkých stôp</itemBatchDelete>
         <itemBatchRemoveEntry>Hromadné odstránenie všetkých položiek zo zoznamu</itemBatchRemoveEntry>
         <itemBatchLimitationWarning>Vybrali ste %u položiek, ale maximálny počet položiek v hromadnej operácii je obmedzený na %u</itemBatchLimitationWarning>
@@ -150,6 +154,7 @@
         <itemSourceWindowsTask>Windows úloha naplánovaná po prihlásení</itemSourceWindowsTask>
         <itemSourceWindowStoreTask>Úloha spustenia aplikácie Microsoft Store</itemSourceWindowStoreTask>
     </ExplorerBar>
+
     <DlgAddNewStartupProgram>
         <DlgAddNewStartupProgramCaption>Pridať nový program spúšťaný pri štarte</DlgAddNewStartupProgramCaption>
         <labelStartupType>Typ spúšťania:</labelStartupType>
@@ -199,6 +204,7 @@
         <comboItemWizardOption2>Vždy</comboItemWizardOption2>
         <comboItemWizardOption3>Zakázať</comboItemWizardOption3>
     </DlgPreferences>
+
     <UninstallWizard>
         <UninstallWizardLocalizedName>Uninstall Wizard</UninstallWizardLocalizedName>
         <UninstallWizardCaption>Odstrániť všetky pozostatky po %s - Uninstall Wizard ™</UninstallWizardCaption>
@@ -220,7 +226,7 @@
         <staticScanStatusRemovedBatch>Všetky vybrané pozostatky boli úspešne odstránené.</staticScanStatusRemovedBatch>
         <staticScanStatusGeneratingTracesList>Vytváranie zoznamu pozostatkov programu…</staticScanStatusGeneratingTracesList>
         <staticHyperlinkRemovalLog>Uložiť záznam odstránenia</staticHyperlinkRemovalLog>
-        <staticHyperlinkRemovalLogTooltip>Uložiť podrobný záznam odstránenia do súboru</staticHyperlinkRemovalLogTooltip>
+        <staticHyperlinkRemovalLogTooltip>Vytvoriť podrobný záznam odinštalácie a do súboru</staticHyperlinkRemovalLogTooltip>
         <staticHyperlinkExport>Exportovať do XML</staticHyperlinkExport>
         <staticHyperlinkExportTooltip>Exportovať výsledok vyhľadávania do XML súboru</staticHyperlinkExportTooltip>
         <treeItemFileSystem>Systém súborov (súbory: %d)</treeItemFileSystem>
@@ -232,17 +238,20 @@
         <btnClose>Zavrieť</btnClose>
         <btnUninstall>Odinštalovať</btnUninstall>
     </UninstallWizard>
+
     <DelayedFilesRemovalDialog>
         <Title>Niektoré súbory neboli odstránené</Title>
         <Instruction1>Nasledujúce súbory neboli odstránené, pretože sú používané systémom:</Instruction1>
         <Instruction2>Tieto súbory budú odstránené pri nasledujúcom reštarte systému.</Instruction2>
         <btnReboot>Reštartovať teraz</btnReboot>
     </DelayedFilesRemovalDialog>
+
     <RunningProcessesDialog>
         <Title>Násilne ukončiť bežiace procesy?</Title>
         <Instruction1>Boli zistené nasledujúce procesy:</Instruction1>
         <Instruction2>Odporúča sa ich manuálne ukončenie, ale Uninstall Wizard ich môže násilne ukončiť.</Instruction2>
     </RunningProcessesDialog>
+
     <InstallTracker>
         <InstallTrackerLocalizedName>Install Tracker</InstallTrackerLocalizedName>
         <Title>Inštalovať a zaznamenať program</Title>
@@ -307,30 +316,36 @@
         <logMSIServiceError2>Chyba: Nepodarilo sa spustiť službu MSI</logMSIServiceError2>
         <logMSIServiceError3>Chyba: Nepodarilo sa zistiť stav služby MSI</logMSIServiceError3>
     </InstallTracker>
+
     <InstallTrackerCustomEntryDialog>
         <Title>Počas zaznamenávania sa nezistili žiadne nové inštalačné položky. Vo všeobecnosti to znamená, že program nie je nainštalovaný korektne, ale pokiaľ ste si istí, že inštalácia prebehla v poriadku, môžete vytvoriť nový vlastný program v zozname aplikácií. Všetky zistené záznamy budú priradené k nemu.</Title>
         <staticName>Názov:</staticName>
         <checkCreateCustomEntry>Chcem vytvoriť vlastnú položku v zozname</checkCreateCustomEntry>
     </InstallTrackerCustomEntryDialog>
+
     <InstallTrackerMultipleEntries>
         <Caption>Zistených viacero inštalačných položiek</Caption>
         <Title>Po skončení inštalácie bolo vo Windows Registroch zistených viacero inštalačných položiek. Vyberte, prosím, hlavnú položku, ktorá sa bude zobrazovať v zozname aplikácií so špeciálnou ikonou v stĺpci 'Zaznamenaný'. Berte na vedomie, že odstránenie zaznamenaných dát hlavnej položky znamená, že Uninstall Tool odstráni zaznamenané dáta všetkých závislých položiek.</Title>
         <btnSelect>Vybrať</btnSelect>
     </InstallTrackerMultipleEntries>
+
     <TracedXMLDialog>
         <TracedXMLDialogCaption>Zaznamenané dáta: %s</TracedXMLDialogCaption>
     </TracedXMLDialog>
+
     <DependentItemsDialog>
         <Title>Odinštalovať '%s'</Title>
         <Instruction>Odstrániť aj závislé položky?</Instruction>
         <Footer>Nainštalovali ste '%s' s povoleným zaznamenávaním pomocou modulu Install Tracker a uvedené položky boli taktiež nainštalované. Znamená to, že pomocou Uninstall Wizard budú tiež odstránené všetky závislé zaznamenané komponenty. Ak sa rozhodnete odobrať len aktuálnu položku, zaznamenané dáta budú ignorované a Uninstall Wizard vykoná štandardnú analýzu pozostatkov tohto programu.</Footer>
         <btnOnlyCurrent>Len %s</btnOnlyCurrent>
     </DependentItemsDialog>
+
     <RelatedItemsDialog>
         <Title>Odinštalovať '%s'</Title>
         <Instruction>Nasledovné aplikácie sú závislé, čo znamená, že ich odinštalovaním odstránite všetky ostatné. Naozaj chcete odstrániť všetky tieto aplikácie?</Instruction>
         <btnUninstallAll>Odinštalovať všetky</btnUninstallAll>
     </RelatedItemsDialog>
+
     <UninstallWizardConfirmation>
         <staticConfirm>Vlastný odinštalačný program skončil. Chcete, aby sa vykonala hĺbková analýza systémových registrov a súborového systému na nepoužívané položky registra a súborov?</staticConfirm>
         <learnMoreAboutWizard>Dozvedieť sa viac o Uninstall Wizard</learnMoreAboutWizard>
@@ -338,15 +353,17 @@
         <btnNo>Nie</btnNo>
         <checkDontAskAgain>Zapamätať si moju voľbu a už sa ma nepýtať (môžete zmeniť v Nastaveniach)</checkDontAskAgain>
     </UninstallWizardConfirmation>
+
     <DlgAbout>
         <DlgAboutCaption>O Uninstall Tool</DlgAboutCaption>
-        <staticWebSite>WWW</staticWebSite>
+        <staticWebSite>Webová stránka</staticWebSite>
         <staticSupport>Podpora</staticSupport>
         <staticEULA>EULA</staticEULA>
         <staticPrivacyPolicy>Privacy policy</staticPrivacyPolicy>
         <staticRegisteredTo>Tento program je registrovaný na meno:</staticRegisteredTo>
         <staticChangeKey>Zmeniť licenčný kľúč</staticChangeKey>
     </DlgAbout>
+
     <UnregDlg>
         <UnregDlgReminder>Pripomenutie skúšobnej doby</UnregDlgReminder>
         <UnregDlgExpired>Skúšobná doba vypršala</UnregDlgExpired>
@@ -356,19 +373,21 @@
         <staticDaysLeft>počet ostávajúcich skúšobných dní: %d</staticDaysLeft>
         <btnBuyNow>Kúpiť teraz</btnBuyNow>
     </UnregDlg>
+
     <EnterKeyDlg>
         <EnterKeyDlgCaption>Aktivácia Uninstall Tool</EnterKeyDlgCaption>
         <Title>Zadajte, prosím, svoje meno a kód z registračného e-mailu:</Title>
         <staticName>Registrované na meno:</staticName>
         <staticKey>Registračný kód:</staticKey>
     </EnterKeyDlg>
+
     <Messages>
         <!-- messages related to Uninstaller -->
         <msgUninstallFailed>Odinštalácia zlyhala.\nChcete odstrániť túto položku programu z registrov a jeho súbory?</msgUninstallFailed>
         <msgForceRemovalTitle>Násilne odstrániť '%s'</msgForceRemovalTitle>
         <msgForceRemovalTitleBatch>Hromadné násilné odstránenie</msgForceRemovalTitleBatch>
-        <msgForceRemovalQuestion>Ste si istý, že chcete vykonať násilné odstránenie tohoto programu?</msgForceRemovalQuestion>
-        <msgForceRemovalQuestionBatch>Ste si istý, že chcete vykonať násilné odstránenie nasledujúcich programov?</msgForceRemovalQuestionBatch>
+        <msgForceRemovalQuestion>Naozaj chcete vykonať násilné odstránenie tohoto programu?</msgForceRemovalQuestion>
+        <msgForceRemovalQuestionBatch>Naozaj chcete vykonať násilné odstránenie nasledujúcich programov?</msgForceRemovalQuestionBatch>
         <msgForceRemovalDescription>Násilné odstránenie nespustí vlastný odinštalačný program. Iba odstráni všetky nájdené súbory a položky registra patriace tomuto programu. Túto funkciu by ste mali použiť iba pre zastarané alebo neplatné položky.</msgForceRemovalDescription>
         <msgForceRemovalDescriptionTraced>Násilné odstránenie sledovaného programu bude veľmi rýchle a bez spustenia asociovaného odinštalátora. Tým sa odstránia všetky systémové súbory a položky registra zaznamenané počas inštalácie.</msgForceRemovalDescriptionTraced>
         <msgForceRemovalDescriptionWindowsComponent>Odstránenie tohto produktu môže spôsobiť, že niektoré funkcie systému Windows alebo iné programy nebudú fungovať správne.</msgForceRemovalDescriptionWindowsComponent>
@@ -376,18 +395,18 @@
         <msgForceRemovalItemDependent>závislý</msgForceRemovalItemDependent>
         <msgLearnMore>Zistiť viac</msgLearnMore>
         <msgForceRemovalCheck>OK, preberám zodpovednosť</msgForceRemovalCheck>
-        <msgRemoveUninstallTool>Ste si istý, že chcete odstrániť Uninstall Tool z Vašeho počítača?</msgRemoveUninstallTool>
-        <msgRemoveEntryQuestion>Ste si istý, že chcete odstrániť tento záznam?</msgRemoveEntryQuestion>
-        <msgRemoveEntryQuestionBatch>Ste si istý, že chcete odstrániť tieto záznamy?</msgRemoveEntryQuestionBatch>
+        <msgRemoveUninstallTool>Naozaj chcete odstrániť Uninstall Tool z Vašeho počítača?</msgRemoveUninstallTool>
+        <msgRemoveEntryQuestion>Naozaj chcete odstrániť tento záznam?</msgRemoveEntryQuestion>
+        <msgRemoveEntryQuestionBatch>Naozaj chcete odstrániť tieto záznamy?</msgRemoveEntryQuestionBatch>
         <msgRemoveEntryDescription>Táto funkcia odstráni položku zo zoznamu. Žiadne pozostatky v registroch alebo v súborovom systéme nebudú odstránené. Túto funkciu by ste mali použiť iba pre zastarané alebo neplatné položky.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nepodarilo sa odstrániť položku registra pre zvolenú položku. \nPravdepodobne nemáte povolený prístup na jej odstránenie.</msgRemoveEntryFailed>
-        <msgForceCancelWaiting>Ste si istý, že chcete násilne ukončiť odinštaláciu tohoto programu?</msgForceCancelWaiting>
+        <msgForceCancelWaiting>Naozaj chcete násilne ukončiť odinštaláciu tohoto programu?</msgForceCancelWaiting>
         <msgForceCancelWaitingFooter>Násilné ukončenie by malo byť použité len v prípade, že štandardný odinštalačný program prestane reagovať (zamrzne), alebo nutne potrebujete zastaviť všetky bežiace odinštalačné procesy. Správny spôsob zrušenia odinštalácie by mal byť vykonaný v rámci štandardného odinštalačného programu, pretože násilné zrušenie môže mať nepredvídateľné účinky.</msgForceCancelWaitingFooter>
         <!-- messages related to Install Tracker -->
         <msgTracedItem>Zaznamenaná položka '%s' je zobrazená v zozname aplikácií so špeciálnou ikonou v stĺpci 'Zaznamenaný'.</msgTracedItem>
         <msgTracedItemAppended>Zaznamenané dáta boli pridané k predchádzajúcej položke '%s'.</msgTracedItemAppended>
         <msgTracedItemAppendedNote>Upozorňujeme, že novoinštalované položky budú považované za závislé položky a môžu byť neskôr odstránené spolu s '%s' (po schválení).</msgTracedItemAppendedNote>
-        <msgUndoTracing>Ste si istý, že chcete, aby Uninstall Tool odstránil všetky zaznamenané dáta pre tento program?</msgUndoTracing>
+        <msgUndoTracing>Naozaj chcete, aby Uninstall Tool odstránil všetky zaznamenané dáta pre tento program?</msgUndoTracing>
         <msgTrackingServiceNotInstalled>Nepodarilo sa sprístupniť službu CisUtMonitor. Preinštalujte program, prosím</msgTrackingServiceNotInstalled>
         <msgTrackingServiceNotInstalled2>Zaznamenávacia služba programu Uninstall Tool ('CisUtMonitor') nie je nainštalovaná. \n\nChcete ju nainštalovať teraz?</msgTrackingServiceNotInstalled2>
         <msgTrackingServiceNotInstalled3>Zaznamenávacia služba programu Uninstall Tool ('CisUtMonitor') nie je nainštalovaná.</msgTrackingServiceNotInstalled3>
@@ -405,11 +424,11 @@
         <msgStartupDeleteConfirm>Týmto úplne odstránite túto položku zo systémového registra (štart menu).\n\nSte si skutočne istý?</msgStartupDeleteConfirm>
         <msgCannotAddNewStartupItem>Chyba pri pridávaní novej položky spúšťania pri štarte, skontrolujte prosím či máte administrátorské oprávnenia alebo kontaktujte programovú podporu pre ďalší postup.</msgCannotAddNewStartupItem>
         <msgCantModifyAutorunEntry>Nemožno zmeniť vlastnosti tohoto záznamu. Pravdepodobne na to nemáte dostatočné oprávnenia.\n\nPre podporu kontaktujte, prosím, Vášho systémového administrátora.</msgCantModifyAutorunEntry>
-        <msgRemoveMultipleItemsQuestion>Ste si istý, že chcete odstrániť tieto položky?</msgRemoveMultipleItemsQuestion>
+        <msgRemoveMultipleItemsQuestion>Naozaj chcete odstrániť tieto položky?</msgRemoveMultipleItemsQuestion>
         <msgRemoveMultipleItemsDescription>Táto voľba odstráni uvedené položky zo systémového registra/Štart Menu, a preto sa nebudú spúšťať pri štarte Windows.</msgRemoveMultipleItemsDescription>
         <!-- other messages -->
         <msgRegSuccess>Ďakujeme Vám za aktiváciu programu Uninstall Tool!</msgRegSuccess>
-        <msgRegFailed>Registračné údaje, ktoré ste zadali, nie sú platné. \n\nSkontrolujte, prosím, či ste meno aj registračný kód zadali presne tak, ako sú uvedené vo Vašom registračnom e-maile.</msgRegFailed>
+        <msgRegFailed>Registračné údaje, ktoré ste zadali, nie sú platné. \n\nSkontrolujte, prosím, či ste meno aj registračný kód zadali presne tak, ako sú uvedené v registračnom e-maile.</msgRegFailed>
         <msgRegSuccessPortableSaved>Vaša licencia bola uložená do súboru 'license.dat' v priečinku programu, takže ju máte k dispozícii všade, kam program premiestnite.</msgRegSuccessPortableSaved>
         <msgRegSuccessOneComputer>Túto licenciu môžete používať na jednom počítači.</msgRegSuccessOneComputer>
         <msgRegSuccessManyComputers>Túto licenciu môžete používať na %d počítačoch.</msgRegSuccessManyComputers>
@@ -431,12 +450,14 @@
         <msgUninstallingMyself>Chcete odstrániť nastavenia Uninstall Tool a všetky dáta zaznamenaných inštalácií?</msgUninstallingMyself>
         <msgUnableToCreateFile>Nie je možné vytvoriť súbor:\n%s</msgUnableToCreateFile>
     </Messages>
+
     <Trial>
         <txtUnregisteredBig>NEREGISTROVANÁ VERZIA</txtUnregisteredBig>
         <msgNotAvailableInTrial>Táto funkcia je dostupná len v registrovanej verzii programu.</msgNotAvailableInTrial>
         <msgNotAvailableInTrial2>Môžete uložiť pozostatky a odstrániť ich neskôr použitím funkcie Násilné odstránenie na položke '%s' v zozname.</msgNotAvailableInTrial2>
         <checkDeleteDataLater>Uložiť a odstrániť pozostatky neskôr</checkDeleteDataLater>
     </Trial>
+
     <HTMLReport>
         <htmlFiles>HTML súbory</htmlFiles>
         <allFiles>Všetky súbory</allFiles>
@@ -444,6 +465,7 @@
         <installedPrograms>Nainštalované programy (%s)</installedPrograms>
         <startupPrograms>Programy spúšťané pri štarte</startupPrograms>
     </HTMLReport>
+
     <Misc>
         <btnOK>OK</btnOK>
         <btnCancel>Zrušiť</btnCancel>
@@ -463,6 +485,7 @@
         <WindowsUpdatesText>Aktualizácie Windows</WindowsUpdatesText>
         <UninstallToolDescription>Kompletná odinštalácia programov. Inštalovať a Zaznamenať softvér. Správa programov spúšťaných pri štarte</UninstallToolDescription>
     </Misc>
+
     <ShellExtension>
         <InstallWithInstallTracker>Inštalovať a zaznamenať pomocou Install Tracker…</InstallWithInstallTracker>
         <InstallWithInstallTrackerTip>Inštalovať a zaznamenať všetky zmeny, ktoré program vykoná vo Vašom počítači</InstallWithInstallTrackerTip>
@@ -471,6 +494,7 @@
         <uninstallWithUninstallToolFailed>Nepodarilo sa nájsť žiadnu aplikáciu na základe poskytnutého odkazu:</uninstallWithUninstallToolFailed>
         <uninstallWithUninstallToolConfirm>Naozaj chcete úplne odstrániť aplikáciu '%s' a všetky jej komponenty?</uninstallWithUninstallToolConfirm>
     </ShellExtension>
+
     <UnhandledExceptionHandler>
         <!-- note for translators: please leave all %x% place-holders in strings. Use \n symbol for long lines. -->
         <msgTitleTemplate>%app_name% - Neošetrená výnimka</msgTitleTemplate>
@@ -479,6 +503,7 @@
         <MailBodyTemplate>Zdravím, podpora.\n\nMám problém s %app_name%. Súbor s výpisom stavu systému je priložený.\n(nezabudnite priložiť súbor %dump_file%)\n\nMoja verzia Windowsu je %winver% a moje akcie pred problémom boli… (napíšte niečo)</MailBodyTemplate>
         <btnSend>Odoslať chybové hlásenie (Odporúčané)</btnSend>
     </UnhandledExceptionHandler>
+
     <Setup>
         <other_tasks>Ďalšie úlohy:</other_tasks>
         <install_service>Inštalácia sledovacej služby (funkcia 'Inštalovať a zaznamenať')</install_service>
