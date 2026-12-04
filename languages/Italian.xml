@@ -121,7 +121,7 @@
         <itemRegistryEntry>Visualizza elementi registro</itemRegistryEntry>
         <itemUninstallInProgress>Disinstallazione in corso</itemUninstallInProgress>
         <itemUninstallInProgressTip>Disinstallazione di '%s'...</itemUninstallInProgressTip>
-        <itemBatchUninstallInProgressTip>Disinstallazione batch in corso. Attendi il completamento della rimozione di tutte le app...</itemBatchUninstallInProgressTip>
+        <itemBatchUninstallInProgressTip>Disinstallazione batch in corso.\nAttendi il completamento della rimozione di tutte le app...</itemBatchUninstallInProgressTip>
         <itemModifyInProgress>Modifica in corso</itemModifyInProgress>
         <itemModifyInProgressTip>Modifica di '%s' in corso. Attendi il completamento del processo di modifica...</itemModifyInProgressTip>
         <itemNothingFound>Nessun risultato!</itemNothingFound>
@@ -198,22 +198,22 @@
         <checkDisplayPopup>Visualizza finestra applicazioni installate di recente</checkDisplayPopup>
         <checkHighlighRecent>Evidenzia programmi installati di recente</checkHighlighRecent>
         <checkRecentOnSecondaryToolbar>Visualizza nella barra strumenti secondaria i programmi recenti</checkRecentOnSecondaryToolbar>
-        <categoryUninstallWizard>Wizard Disinstallazione</categoryUninstallWizard>
-        <staticWizardDesctiption>Il wizard disinstallazione™ consente di rimuovere completamente dal sistema il software indesiderato anziché limitarsi ad usare il suo disinstallatore, che potrebbe lasciare file e/o voci di registro residui.\nDopo aver avviato il programma di disinstallazione predefinito, il Wizard disinstallazione effettua una scansione approfondita del registro e dei file di sistema, rilevando voci inutilizzate e file superflui.\nIl Wizard disinstallazione si avvia sempre sui programmi tracciati.</staticWizardDesctiption>
-        <staticWizardUsage>Wizard Disinstalla usando il disinstallatore predefinito:</staticWizardUsage>
+        <categoryUninstallWizard>Procedura guidata disinstallazione</categoryUninstallWizard>
+        <staticWizardDesctiption>La procedura guidata disinstallazione™ consente di rimuovere completamente dal sistema il software indesiderato anziché limitarsi ad usare il suo disinstallatore, che potrebbe lasciare file e/o voci di registro residui.\nDopo aver avviato il programma di disinstallazione predefinito, la procedura guidata disinstallazione effettua una scansione approfondita del registro e dei file di sistema, rilevando voci inutilizzate e file superflui.\nLa procedura guidata disinstallazione si avvia sempre con i programmi tracciati.</staticWizardDesctiption>
+        <staticWizardUsage>Procedura guidata disinstallazione con disinstallatore predefinito:</staticWizardUsage>
         <comboItemWizardOption1>Chiedi prima di avviare</comboItemWizardOption1>
         <comboItemWizardOption2>Avvia automaticamente</comboItemWizardOption2>
         <comboItemWizardOption3>Disattiva</comboItemWizardOption3>
     </DlgPreferences>
 
     <UninstallWizard>
-        <UninstallWizardLocalizedName>Wizard disinstallazione</UninstallWizardLocalizedName>
-        <UninstallWizardCaption>Wizard disinstallazione™ - Rimozione di tutte le tracce di %s</UninstallWizardCaption>
+        <UninstallWizardLocalizedName>Procedura guidata disinstallazione disinstallazione</UninstallWizardLocalizedName>
+        <UninstallWizardCaption>Procedura disinstallazione™ - Rimozione tracce di %s</UninstallWizardCaption>
         <captionQuestionUninstall>Vuoi disinstallare '%s'?</captionQuestionUninstall>
         <captionQuestionUninstallBatch>Vuoi disinstallare le '%u' applicazioni selezionate?</captionQuestionUninstallBatch>
         <captionUninstalling>Disinstallazione di %s...</captionUninstalling>
-        <statusUninstallInfo>Il wizard disinstallazione prima esegue il programma predefinito associato per la disinstallazione e in seguito pulisce i residui.</statusUninstallInfo>
-        <statusUninstallInfoBatch>Il wizard disinstallazione prima esegue il programma predefinito associato per la disinstallazione di ogni applicazione. Quindi visualizza i residui da pulire. </statusUninstallInfoBatch>
+        <statusUninstallInfo>La procedura guidata disinstallazione prima esegue il programma predefinito associato per la disinstallazione e in seguito pulisce i residui.</statusUninstallInfo>
+        <statusUninstallInfoBatch>La procedura guidata disinstallazione prima esegue il programma predefinito associato per la disinstallazione di ogni applicazione. Quindi visualizza i residui da pulire. </statusUninstallInfoBatch>
         <statusPerformingUninstall>Effettua la disinstallazione standard usando il disinstallatore standard, che potrebbe richiedere una interazione utente.</statusPerformingUninstall>
         <statusScanning>Ricerca di file, cartelle, e voci di registro residue...</statusScanning>
         <statusScanningTraced>Creazione elenco tracce residue. Attendi...</statusScanningTraced>
@@ -233,7 +233,7 @@
         <treeItemFileSystem>File system (%d elementi)</treeItemFileSystem>
         <treeItemRegistry>Registro (%d elementi)</treeItemRegistry>
         <treeItemPopopMenuBrowse>Sfoglia...</treeItemPopopMenuBrowse>
-        <staticOverallInfo>'%d' file (%s) e '%d' voci registro sono ancora presenti nel computer</staticOverallInfo>
+        <staticOverallInfo>Nel computer sono presenti '%d' file (%s) e '%d' voci registro</staticOverallInfo>
         <btnFinish>Fine</btnFinish>
         <btnCancel>Annulla</btnCancel>
         <btnClose>Chiudi</btnClose>
@@ -250,7 +250,7 @@
     <RunningProcessesDialog>
         <Title>Vuoi chiudere forzatamente i processi in funzione?</Title>
         <Instruction1>Sono stati rilevati i seguenti processi:</Instruction1>
-        <Instruction2>Si consiglia di terminarli manualmente prima della rimozione, anche se il Wizard Disinstallazione può terminarli forzatamente.</Instruction2>
+        <Instruction2>Ti consigliamo di terminarli manualmente prima della rimozione, anche se la procedura guidata disinstallazione può terminarli forzatamente.</Instruction2>
     </RunningProcessesDialog>
 
     <InstallTracker>
@@ -337,7 +337,7 @@
     <DependentItemsDialog>
         <Title>Disinstalla '%s'</Title>
         <Instruction>Vuoi rimuovere anche gli elementi che ne dipendono?</Instruction>
-        <Footer>Hai installato '%s' con il tracciamento di Install Tracker attivato e gli elementi soprastanti sono stati installati anch'essi.\nSignifica che usando il wizard disinstallazione ogni componente dipendente tracciato verrà anch'esso rimosso. Selezionando la rimozione del solo elemento attuale, i dati del tracciamento verranno ignorati ed il wizard disinstallazione effettuerà la scansione per la ricerca di rimanenze relative a questo programma.</Footer>
+        <Footer>Hai installato '%s' con il tracciamento di Install Tracker attivato e gli elementi soprastanti sono stati installati anch'essi.\nSignifica che usando la procedura guidata disinstallazione ogni componente dipendente tracciato verrà anch'esso rimosso. Selezionando la rimozione del solo elemento attuale, i dati del tracciamento verranno ignorati e la procedura guidata disinstallazione effettuerà la scansione per la ricerca di rimanenze relative a questo programma.</Footer>
         <btnOnlyCurrent>Solo %s</btnOnlyCurrent>
     </DependentItemsDialog>
 
@@ -349,7 +349,7 @@
 
     <UninstallWizardConfirmation>
         <staticConfirm>Il disinstallatore incorporato ha completato il suo lavoro. Vuoi eseguire una scansione approfondita del registro di sistema e del file system per cercare voci di registro e file inutili residui?</staticConfirm>
-        <learnMoreAboutWizard>Altre informazioni sul wizard disinstallazione</learnMoreAboutWizard>
+        <learnMoreAboutWizard>Altre info su procedura guidata disinstallazione</learnMoreAboutWizard>
         <btnYes>Si</btnYes>
         <btnNo>No</btnNo>
         <checkDontAskAgain>Ricorda la mia scelta e non chiederlo più (si può modificare in Impostazioni)</checkDontAskAgain>
