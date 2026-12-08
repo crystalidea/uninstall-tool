@@ -215,6 +215,7 @@
         <statusNothingFound>Nenalezeny žádne zapomenuté záznamy.</statusNothingFound>
         <statusAllTracesRemoved>Všechny záznamy odstráněny</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Odstraňuji záznamy programu...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Zastavuji odstraňování...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool zjistil, že na vašem počítači stále zůstavají následující záznamy programu. Pečlivě je, prosím, zkontrolujte a když budete připraveni odstranit zvolené záznamy, stlačte 'Dokončit'.</staticScanStatusFound>
         <staticScanStatusRemoved>Program %s byl úspěšně odstraněn.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Jste si jisti, že chcete odstranit Uninstall Tool z vašeho počítače?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Jste si jisti, že chcete odstranit tenhle záznam?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Nalezené zapomenuté záznamy nebudou odstraněny. Chcete zavřít průvodce?</msgCancelWizard>
         <msgRemoveEntryDescription>Tato volba odstraní zvolenou položku pouze ze seznamu. Nebudou odstraněné žádné zapomenuté položky v registru nebo v souborovém systému. Měli by jste používat tuto funkci jenom na neplatné nebo poškozené položky seznamu.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nepodařilo se smazat záznam v registrech pro zvolenou položku. \nPravděpodobně k němu nemáte povolen přístup.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Jste si jisti, že chcete násilně ukončit odinstalaci tohoto programu?</msgForceCancelWaiting>

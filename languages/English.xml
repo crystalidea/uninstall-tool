@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageStrings version="3.8.2" LangID="1033" Author="CrystalIDEA Software Team">
+<LanguageStrings version="3.8.3" LangID="1033" Author="CrystalIDEA Software Team">
     <MainMenu>
         <mnuFile>&amp;File</mnuFile>
         <mnuFileExport>&amp;Export to HTML...</mnuFileExport>
@@ -222,6 +222,7 @@
         <statusNothingFound>No leftover traces found.</statusNothingFound>
         <statusAllTracesRemoved>All Traces Removed</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Deleting program traces...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Stopping removal...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool detected that the following program traces still remain on your computer. Please review them carefully and once you are ready to remove selected items, click 'Finish'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s has been successfully removed.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -399,6 +400,7 @@
         <msgRemoveUninstallTool>Are you sure you want to remove Uninstall Tool from your computer?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Are you sure you want to remove this entry?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>The leftovers found will not be removed. Close the wizard?</msgCancelWizard>
         <msgRemoveEntryDescription>This function will only remove an item from the list. No leftover registry or file system items will be deleted. Use this only for obsolete or invalid list entries.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Failed to delete the registry entry of this item. \nYou probably have no access to do it.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Are you sure you want to force cancel uninstallation of this program?</msgForceCancelWaiting>
@@ -508,6 +510,7 @@
     <Setup>
         <other_tasks>Other Tasks:</other_tasks>
         <install_service>Install tracing service ('Install and Trace' feature)</install_service>
+        <shell_ext>Add Uninstall Tool commands to the Windows Explorer context menu</shell_ext>
         <installing_driver>Installing kernel driver...</installing_driver>
         <ut_initializing>Uninstall Tool is initializing...</ut_initializing>
         <pin_to_taskbar_text>Pin Uninstall Tool icon to the taskbar</pin_to_taskbar_text>

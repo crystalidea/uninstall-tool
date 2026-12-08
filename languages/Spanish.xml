@@ -215,6 +215,7 @@
         <statusNothingFound>No se encontraron rastros restantes.</statusNothingFound>
         <statusAllTracesRemoved>Todos los rastros removidos</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Eliminando rastros de aplicaciones...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Deteniendo la eliminación...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool ha detectado que los siguientes rastros de la aplicación todavía permanecen en su computadora. Por favor revíselos cuidadosamente y una vez que esté listo para remover los elementos seleccionados, haga clic en 'Finalizar'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s ha sido removido exitosamente.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Todos los restantes seleccionados han sido removidos exitosamente.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>¿Está seguro que quiere remover Uninstall Tool de su computadora?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>¿Está seguro que quiere remover esta entrada?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>¿Está seguro que quiere remover estas entradas?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>No se borrarán los rastros restantes encontrados. ¿Quiere cerrar el asistente?</msgCancelWizard>
         <msgRemoveEntryDescription>Esta función sólo removerá el elemento de la lista. No se eliminarán elementos del sistema de archivos o del registro. Debería usar esta función sólo en entradas obsoletas o inválidas de la lista.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Fallo al eliminar la entrada del registro de este elemento. \nProbablemente no tiene acceso a él.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>¿Está seguro que quiere forzar la cancelación de la desinstalación de esta aplicación?</msgForceCancelWaiting>

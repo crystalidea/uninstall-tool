@@ -215,6 +215,7 @@
         <statusNothingFound>Không có dấu vết còn sót lại.</statusNothingFound>
         <statusAllTracesRemoved>Tất cả các dấu vết được loại bỏ</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Xóa dấu vết chương trình ...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Đang dừng xóa ...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool phát hiện ra rằng các dấu vết chương trình sau đây vẫn còn trên máy tính của bạn. Vui lòng xem lại cẩn thận và một khi bạn đã sẵn sàng để loại bỏ các mục đã chọn, bấm vào "Hoàn thành".</staticScanStatusFound>
         <staticScanStatusRemoved>%s đã được gỡ bỏ thành công.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Tất cả mục thừa lựa chọn đã được gỡ bỏ thành công.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Bạn có chắc chắn bạn muốn loại bỏ Uninstall Tool từ máy tính của bạn?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Bạn có chắc chắn bạn muốn loại bỏ mục này?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Bạn có chắc chắn bạn muốn loại những bỏ mục này?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Các dấu vết còn sót lại sẽ không bị loại bỏ. Bạn có muốn đóng trình hướng dẫn không?</msgCancelWizard>
         <msgRemoveEntryDescription>Chức năng này sẽ chỉ loại bỏ một mục từ danh sách. Không đăng ký còn sót lại hoặc các mục hệ thống tập tin sẽ bị xóa. Chỉ nên sử dụng nó cho mục danh sách lỗi thời hoặc không hợp lệ.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Không thể xóa các mục đăng ký này. \nBạn có thể không có quyền truy cập để làm điều đó.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Bạn có chắc chắn muốn ép buộc hủy bỏ việc gỡ bỏ các chương trình này?</msgForceCancelWaiting>

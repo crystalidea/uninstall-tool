@@ -2,7 +2,7 @@
 <LanguageStrings version="3.4" LangID="1055" Author="Mustafa Enver OKAY">
     <MainMenu>
         <mnuFile>&amp;Dosya</mnuFile>
-        <mnuFileExport>&amp;HTML Olarak Ver...</mnuFileExport>
+        <mnuFileExport>&amp;HTML Olarak Dışa Aktar...</mnuFileExport>
         <mnuFileExit>&amp;Çıkış</mnuFileExit>
         <mnuAction>&amp;Eylem</mnuAction>
         <mnuActionUninstall>&amp;Kaldır...</mnuActionUninstall>
@@ -178,9 +178,9 @@
         <checkSmallIcons>Küçük simgeler</checkSmallIcons>
         <checkMark32bitApps>Mark 32-bit apps</checkMark32bitApps>
         <frameColorScheme>Renk Şeması</frameColorScheme>
-        <colorSchemeAuto>Match Windows light/dark mode</colorSchemeAuto>
-        <colorSchemeLight>Light mode (default)</colorSchemeLight>
-        <colorSchemeDark>Dark mode</colorSchemeDark>
+        <colorSchemeAuto>Windows'un açık/koyu modu ile eşleştir</colorSchemeAuto>
+        <colorSchemeLight>Açık mod (varsayılan)</colorSchemeLight>
+        <colorSchemeDark>Koyu mod</colorSchemeDark>
         <!-- Uninstaller -->
         <staticTreeLikeUpdates>Güncellemeleri (alt madde) ağaç yapısında göster</staticTreeLikeUpdates>
         <checkDisplayUpdates>Yazılım değişikliklerini görüntüle :</checkDisplayUpdates>
@@ -215,6 +215,7 @@
         <statusNothingFound>Kalıntı izleri bulunamadı.</statusNothingFound>
         <statusAllTracesRemoved>Tüm İzler Kaldırıldı</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Program izleri siliniyor...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Silme işlemi durduruluyor...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool bilgisayarınızda aşağıdaki program izlerini tespit etti. Lütfen kaldırma öncesinde dikkatlice gözden geçirin, hazır olduğunuzda ilgili maddeleri seçip 'Bitir' düğmesine basın.</staticScanStatusFound>
         <staticScanStatusRemoved>%s başarılı bir şekilde kaldırıldı.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Tüm izler başarılı bir şekilde kaldırıldı.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Uninstall Tool'u bilgisayarınızdan kaldırmak istediğinize emin misiniz?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Bu programı listeden silmek istediğinize emin misiniz?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Bu girdileri kaldırmak istediğinize emin misiniz?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Bulunan kalıntı izleri silinmeyecek. Pencereyi kapatmak istediğinize emin misiniz?</msgCancelWizard>
         <msgRemoveEntryDescription>Bu uygulama sadece maddeyi listeden kaldırır. Dosya ve kayıt defterindeki kalıntılar silinmez. Bu özelliği, sadece kullanılmayan ve hatalı girdileri temizlemek için tercih edin.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Bu maddenin kayıt defteri girdisinin silinmesi başarısız oldu. \nBu girdiye ulaşamayabilirsiniz.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Bu programı kaldırmayı zorla iptal etmek istediğinize emin misiniz?</msgForceCancelWaiting>

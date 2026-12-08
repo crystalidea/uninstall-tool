@@ -8,9 +8,9 @@
         <mnuActionUninstall>&amp;Désinstaller...</mnuActionUninstall>
         <mnuActionModify>&amp;Modifier...</mnuActionModify>
         <mnuActionDelete>&amp;Suppression forcée</mnuActionDelete>
-        <mnuActionDeleteBatch>&amp;Forcer plusieurs effacement</mnuActionDeleteBatch>
+        <mnuActionDeleteBatch>Suppression &amp;forcée par lots</mnuActionDeleteBatch>
         <mnuActionRemoveEntry>Supprimer &amp;cette entrée</mnuActionRemoveEntry>
-        <mnuActionRemoveEntryBatch>&amp;Effacer plusieurs entrées</mnuActionRemoveEntryBatch>
+        <mnuActionRemoveEntryBatch>Supprimer les &amp;entrées par lots</mnuActionRemoveEntryBatch>
         <mnuTracedData>Données pistées</mnuTracedData>
         <mnuTracedDataAsXML>Afficher en xml ...</mnuTracedDataAsXML>
         <mnuTracedDataUndoTracing>Supprimer les données pistées</mnuTracedDataUndoTracing>
@@ -18,7 +18,7 @@
         <mnuActionJumpToRegistry>&amp;Entrée du registre</mnuActionJumpToRegistry>
         <mnuActionJumpToProgramFolder>&amp;Dossier d'installation</mnuActionJumpToProgramFolder>
         <mnuActionJumpToWebSite>&amp;Site web du programme</mnuActionJumpToWebSite>
-        <mnuActionOpenWindowsStore>Ovrir avec Microsoft Store</mnuActionOpenWindowsStore>
+        <mnuActionOpenWindowsStore>Ouvrir dans le Microsoft Store</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>Parcourir le dossier...</mnuActionBrowseLocation>
         <mnuActionBrowseSource>Parcourir le registre...</mnuActionBrowseSource>
         <mnuActionGoogleFor>Google pour</mnuActionGoogleFor>
@@ -73,7 +73,7 @@
         <staticNoProgramsInCategory>Il n'y a pas de programmes dans la catégorie '%s'</staticNoProgramsInCategory>
         <staticNoStartupItems>il n'y'a pas de programme qui s'exécute automatiquement au démarrage de Windows</staticNoStartupItems>
         <staticNoStartupItemsTip>Vous pouvez ajouter manuellement &lt;a&gt;un nouveau programme&lt;/a&gt;</staticNoStartupItemsTip>
-        <mark32bitItem>(32-bit)</mark32bitItem>
+        <mark32bitItem>(32 bits)</mark32bitItem>
     </ListCtrl>
     <ToolBar>
         <btnUninstaller>Désinstaller</btnUninstaller>
@@ -215,6 +215,7 @@
         <statusNothingFound>Pas de trace restante trouvée.</statusNothingFound>
         <statusAllTracesRemoved>Nettoyage complet !!!</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Effacement des traces du programme...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Arrêt de l'effacement...</statusStoppingRemoval>
         <staticScanStatusFound>L'outil de désinstallation a découvert des traces résiduelles du programme sur votre ordinateur. Soyez certain que ces éléments du registre ne sont plus utilisés. Une fois votre choix fait, cliquez sur terminer.</staticScanStatusFound>
         <staticScanStatusRemoved>%s a été désinstallé avec succès.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Tous les restes sélectionnés ont été supprimés avec succès.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Êtes vous sur de vouloir supprimer Uninstall Tool de votre ordinateur?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Êtes vous sur de vouloir supprimer cette entrée ?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Êtes vous sur de vouloir supprimer ces entrées ?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Les traces restantes ne seront pas supprimées. Fermer l'assistant ?</msgCancelWizard>
         <msgRemoveEntryDescription>Cette fonction ne supprime que l'élément de la liste. Aucune clef du registre ou fichier de l'ordinateur ne sera effacé. Utiliser cette fonction seulement sur les entrées obsolètes ou sans fondement.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Impossible de supprimer la clef du registre pour cette article.\nVous n'avez probablement pas accès pour le faire.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Êtes-vous sûr de vouloir forcer l'annulation de la désinstallation de ce programme ?</msgForceCancelWaiting>

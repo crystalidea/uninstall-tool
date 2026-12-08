@@ -215,6 +215,7 @@
         <statusNothingFound>Ingen tilbageblevne spor fundet.</statusNothingFound>
         <statusAllTracesRemoved>Alle Spor Fjernet</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Sletter program spor...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Stopper sletningen...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool fandt at det følgende program's spor stadigvæk er på din computer. Gennemse dem venligst nøje og når du er klar til at fjerne de valgte emner, klik på 'Færdig'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s er succesfuldt blevet fjernet.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Alle valgte tilbageblevne emner er succesfuldt blevet fjernet.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Er du sikker på at du vil fjerne Uninstall Tool fra din computer?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Er du sikker på at du vil fjerne denne angivelse?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Er du sikker på at du vil fjerne disse angivelser?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>De tilbageblevne spor bliver ikke fjernet. Vil du lukke guiden?</msgCancelWizard>
         <msgRemoveEntryDescription>Denne funktion vil kun fjerne et emne på listen. Ingen tilbageblevne register el. system fil emner vil blive slettet. Bør kun bruges til ufuldstændige og ugyldige angivelser.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Fejlede sletning af register angivelse af dette emne. \nDu har muligvis ingen rettigheder til at gøre dette.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Er du sikker på at du vil tvangs annullére afinstallationen af dette program?</msgForceCancelWaiting>

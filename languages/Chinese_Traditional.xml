@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageStrings version="3.8.2" LangID="1028,3076,5124" Author="Danfong">
+<LanguageStrings version="3.8.3" LangID="1028,3076,5124" Author="Danfong">
     <MainMenu>
         <mnuFile>檔案(&amp;F)</mnuFile>
         <mnuFileExport>匯出成 HTML(&amp;E)...</mnuFileExport>
@@ -215,6 +215,7 @@
         <statusNothingFound>未找到殘餘的遺留項目。</statusNothingFound>
         <statusAllTracesRemoved>已移除所有遺留項目</statusAllTracesRemoved>
         <statusDeletingProgramTraces>正在刪除程式遺留項目...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>正在停止刪除...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool 偵測到下列程式遺留項目仍殘餘在您的電腦上，請小心地檢閱並且當您準備移除所選項目時，請按一下 [完成]。</staticScanStatusFound>
         <staticScanStatusRemoved>%s 已成功移除。</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>所有所選的殘餘項目已成功移除。</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>您確定真的要從您的電腦上移除 Uninstall Tool 嗎?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>您確定真的要移除此項目嗎?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>您確定真的要移除這些項目嗎?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>找到的殘餘遺留項目將不會被移除。您確定要關閉精靈嗎?</msgCancelWizard>
         <msgRemoveEntryDescription>此功能將只會從清單移除項目，將不會刪除殘餘登錄檔或檔案系統項目。您僅能使用此功能於過時或無效的清單項目。</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>無法刪除此項目的登錄項目\n您可能沒有存取的權限。</msgRemoveEntryFailed>
         <msgForceCancelWaiting>您確定真的要強制取消此程式的解除安裝嗎?</msgForceCancelWaiting>

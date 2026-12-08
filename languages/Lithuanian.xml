@@ -215,6 +215,7 @@
         <statusNothingFound>Nieko nerasta</statusNothingFound>
         <statusAllTracesRemoved>Visi programos likučiai panaikinti</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Likučių šalinimas...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Šalinimo stabdymas...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool rado šiuos programos likučius kompiuteryje. Atidžiai peržiūrėkite šiuos elementus prieš šalindami.</staticScanStatusFound>
         <staticScanStatusRemoved>%s sėkmingai pašalinta iš kompiuterio</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Tikrai norite pašalinti Uninstall Tool iš kompiuterio?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Pašalinti įrašą iš programų sąrašo?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Rasti programos likučiai nebus pašalinti. Uždaryti vediklį?</msgCancelWizard>
         <msgRemoveEntryDescription>Ši funkcija pašalins tik įrašą iš programų sąrašo (iš registro). Jokie failai ir registro elementai pašalinti nebus. Naudokite šią funkciją tik klaidingiems ir pasenusiems įrašams.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Įrašas iš registro nepašalintas. \nGreičiausiai neturite tam teisių.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Tikrai priverstinai stabdyti programos šalinimą?</msgForceCancelWaiting>

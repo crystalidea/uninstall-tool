@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageStrings version="3.8.2" LangID="2052,4100" Author="Zhou Manlian; update by ZB_Sun">
+<LanguageStrings version="3.8.3" LangID="2052,4100" Author="Zhou Manlian; update by ZB_Sun">
     <MainMenu>
         <mnuFile>文件(&amp;F)</mnuFile>
         <mnuFileExport>导出为 HTML(&amp;E)...</mnuFileExport>
@@ -15,20 +15,20 @@
         <mnuTracedDataAsXML>以 XML 格式查看...</mnuTracedDataAsXML>
         <mnuTracedDataUndoTracing>撤销追踪</mnuTracedDataUndoTracing>
         <mnuTracedDataAppend>添加追踪数据 (追踪安装)...</mnuTracedDataAppend>
-        <mnuActionJumpToRegistry>注册表条目(&amp;R)</mnuActionJumpToRegistry>
+        <mnuActionJumpToRegistry>注册表项(&amp;R)</mnuActionJumpToRegistry>
         <mnuActionJumpToProgramFolder>安装文件夹(&amp;I)</mnuActionJumpToProgramFolder>
         <mnuActionJumpToWebSite>程序网站(&amp;P)</mnuActionJumpToWebSite>
         <mnuActionOpenWindowsStore>在 Windows 应用商店中打开</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>浏览程序位置...</mnuActionBrowseLocation>
-        <mnuActionBrowseSource>浏览来源...</mnuActionBrowseSource>
-        <mnuActionGoogleFor>通过谷歌搜索</mnuActionGoogleFor>
+        <mnuActionBrowseSource>浏览安装来源...</mnuActionBrowseSource>
+        <mnuActionGoogleFor>用谷歌搜索</mnuActionGoogleFor>
         <mnuView>查看(&amp;V)</mnuView>
         <mnuViewMainToolbar>主工具栏</mnuViewMainToolbar>
         <mnuViewMainToolbarShow>显示主工具栏</mnuViewMainToolbarShow>
         <mnuViewMainToolbarButtonLabels>在图标下显示按钮标签</mnuViewMainToolbarButtonLabels>
         <mnuViewSecondaryToolbar>副工具栏</mnuViewSecondaryToolbar>
         <mnuViewRefresh>刷新(&amp;R)</mnuViewRefresh>
-        <mnuViewListColumnsReset>重置列</mnuViewListColumnsReset>
+        <mnuViewListColumnsReset>恢复默认列</mnuViewListColumnsReset>
         <mnuViewLanguage>界面语言</mnuViewLanguage>
         <mnuTools>工具(&amp;T)</mnuTools>
         <mnuToolsSystemTools>系统工具</mnuToolsSystemTools>
@@ -54,10 +54,10 @@
     <ListCtrl>
         <columnProgramName>程序名称</columnProgramName>
         <columnSize>大小</columnSize>
-        <columnInstallationDate>安装时间</columnInstallationDate>
+        <columnInstallationDate>安装日期</columnInstallationDate>
         <columnTraced>已追踪</columnTraced>
         <staticNoItemsMatchingFilterTip>&lt;a&gt;重置&lt;/a&gt; 搜索过滤 (按 Esc 键) 或尝试浏览其他类别</staticNoItemsMatchingFilterTip>
-        <staticLoading>加载中，请稍等...</staticLoading>
+        <staticLoading>正在加载，请稍候...</staticLoading>
         <!-- Start up pane -->
         <columnStatus>状态</columnStatus>
         <columnSource>来源</columnSource>
@@ -110,7 +110,7 @@
         <itemBatchLimitationWarning>您已选择 %u 个项目但一次批量操作的最大项目数被限制为 %u</itemBatchLimitationWarning>
         <itemCancelWaiting>取消</itemCancelWaiting>
         <itemSearch>搜索</itemSearch>
-        <itemShortSearchTip>键入要查找的程序</itemShortSearchTip>
+        <itemShortSearchTip>输入即可查找程序</itemShortSearchTip>
         <itemVersion>版本:</itemVersion>
         <itemInstalledOn>安装/更新时间:</itemInstalledOn>
         <itemPublisher>发行商:</itemPublisher>
@@ -178,7 +178,7 @@
         <checkSmallIcons>小图标</checkSmallIcons>
         <checkMark32bitApps>标示 32 位应用程序</checkMark32bitApps>
         <frameColorScheme>颜色方案</frameColorScheme>
-        <colorSchemeAuto>匹配 Windows 浅色/深色 模式</colorSchemeAuto>
+        <colorSchemeAuto>跟随 Windows 深色/浅色模式</colorSchemeAuto>
         <colorSchemeLight>浅色模式 (默认)</colorSchemeLight>
         <colorSchemeDark>深色模式</colorSchemeDark>
         <!-- Uninstaller -->
@@ -208,13 +208,14 @@
         <statusUninstallInfo>卸载向导会首先启动关联的默认卸载程序并在之后清理残留项。</statusUninstallInfo>
         <statusUninstallInfoBatch>卸载向导会首先为每个应用启动关联的默认卸载程序。然后显示所有要清理的残留项的清单。</statusUninstallInfoBatch>
         <statusPerformingUninstall>使用内置的卸载程序执行标准卸载，可能需要用户的交互操作。</statusPerformingUninstall>
-        <statusScanning>正在扫描残留的文件，文件夹和注册表项目...</statusScanning>
+        <statusScanning>正在扫描残留的文件、文件夹和注册表项...</statusScanning>
         <statusScanningTraced>正在生成残留痕迹项目的清单，请稍等...</statusScanningTraced>
         <statusForceRemoval>强制删除 '%s'</statusForceRemoval>
-        <statusLeftOverTracesFound>发现残留痕迹!</statusLeftOverTracesFound>
+        <statusLeftOverTracesFound>发现残留痕迹！</statusLeftOverTracesFound>
         <statusNothingFound>未发现残留痕迹。</statusNothingFound>
-        <statusAllTracesRemoved>所有痕迹均已删除</statusAllTracesRemoved>
+        <statusAllTracesRemoved>残留痕迹已全部清除</statusAllTracesRemoved>
         <statusDeletingProgramTraces>正在删除程序痕迹...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>正在停止删除...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool 检测到以下程序痕迹仍然残留在您的电脑中。请仔细检查如果您准备删除选定项目，请点击 '完成'。</staticScanStatusFound>
         <staticScanStatusRemoved>%s 已被成功删除。</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>所有选中的残留痕迹已经被成功删除。</staticScanStatusRemovedBatch>
@@ -223,8 +224,8 @@
         <staticHyperlinkRemovalLogTooltip>将详细的卸载日志保存到文件</staticHyperlinkRemovalLogTooltip>
         <staticHyperlinkExport>导出为 XML</staticHyperlinkExport>
         <staticHyperlinkExportTooltip>导出扫描结果为 XML 文件</staticHyperlinkExportTooltip>
-        <treeItemFileSystem>文件系统 (%d 个项目)</treeItemFileSystem>
-        <treeItemRegistry>注册表 (%d 个项目)</treeItemRegistry>
+        <treeItemFileSystem>文件系统（%d 项）</treeItemFileSystem>
+        <treeItemRegistry>注册表（%d 项）</treeItemRegistry>
         <treeItemPopopMenuBrowse>浏览...</treeItemPopopMenuBrowse>
         <staticOverallInfo>%d 个文件 (%s) 和 %d 个注册表项目仍然留在您的电脑中</staticOverallInfo>
         <btnFinish>完成</btnFinish>
@@ -364,10 +365,10 @@
     </EnterKeyDlg>
     <Messages>
         <!-- messages related to Uninstaller -->
-        <msgUninstallFailed>卸载失败。 \n您想要清理该程序的注册表条目并清除其文件吗?</msgUninstallFailed>
+        <msgUninstallFailed>卸载失败。\n是否要从注册表中清除该程序的条目，并清理其相关文件？</msgUninstallFailed>
         <msgForceRemovalTitle>强制删除 '%s'</msgForceRemovalTitle>
         <msgForceRemovalTitleBatch>批量强制删除</msgForceRemovalTitleBatch>
-        <msgForceRemovalQuestion>您确认要对该程序执行强制删除吗?</msgForceRemovalQuestion>
+        <msgForceRemovalQuestion>确定要强制删除此程序吗？</msgForceRemovalQuestion>
         <msgForceRemovalQuestionBatch>您确认要对下列程序执行强制删除吗?</msgForceRemovalQuestionBatch>
         <msgForceRemovalDescription>强制删除该应用程序将不会运行其关联的卸载程序，这只会清除所有找到的属于该程序的文件和注册表项目。您应该只对废弃或无效的项目使用该功能。</msgForceRemovalDescription>
         <msgForceRemovalDescriptionTraced>强制删除已追踪的程序执行速度极快并会跳过其关联的卸载程序。 这会清除安装时追踪到的所有文件和注册表项目。</msgForceRemovalDescriptionTraced>
@@ -377,10 +378,11 @@
         <msgLearnMore>了解更多</msgLearnMore>
         <msgForceRemovalCheck>好的，我了解相关责任</msgForceRemovalCheck>
         <msgRemoveUninstallTool>您确认要从电脑中删除 Uninstall Tool 吗?</msgRemoveUninstallTool>
-        <msgRemoveEntryQuestion>您确认要删除这个条目吗?</msgRemoveEntryQuestion>
+        <msgRemoveEntryQuestion>确定要删除此条目吗？</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>您确认要删除这些条目吗?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>已发现的残留痕迹不会被清除。确定要关闭向导吗？</msgCancelWizard>
         <msgRemoveEntryDescription>此功能将只会从列表中删除该项目，而不会删除残留的注册表项或文件。您应该只对废弃或无效的项目使用该功能。</msgRemoveEntryDescription>
-        <msgRemoveEntryFailed>删除该项目的注册表条目失败。 \n您可能没有足够的权限进行该操作。</msgRemoveEntryFailed>
+        <msgRemoveEntryFailed>无法删除此程序的注册表项。\n您可能没有足够的权限。</msgRemoveEntryFailed>
         <msgForceCancelWaiting>您确认要强制取消该程序的卸载?</msgForceCancelWaiting>
         <msgForceCancelWaitingFooter>强制取消应该只在默认卸载程序无响应或您急需停止所有当前正在运行的卸载进程时被执行。正确的取消操作应该通过程序的默认卸载器完成，因为强制取消可能会导致无法预料的影响。</msgForceCancelWaitingFooter>
         <!-- messages related to Install Tracker -->
@@ -418,7 +420,7 @@
         <msgRegNotForPortableTitle>此密钥无法激活便携版</msgRegNotForPortableTitle>
         <msgRegNotForPortableText>便携版需要专用的许可证密钥。这类许可证允许同一位用户无需安装即可在多台电脑上使用 Uninstall Tool，不限台数。您输入的是标准许可证密钥，它只能用于安装版的 Uninstall Tool。</msgRegNotForPortableText>
         <msgRegNotForPortableLink>查看授权方案</msgRegNotForPortableLink>
-        <msgNewVersionAvailable>新版本 %s 可用</msgNewVersionAvailable>
+        <msgNewVersionAvailable>新版本 %s 现已可用</msgNewVersionAvailable>
         <msgNewVersionAvailableCurrentVersion>当前版本: %s</msgNewVersionAvailableCurrentVersion>
         <msgNewVersionAvailableWhatsNew>更新信息:</msgNewVersionAvailableWhatsNew>
         <msgNewVersionDownload>现在下载</msgNewVersionDownload>
@@ -441,7 +443,7 @@
         <htmlFiles>HTML 文件</htmlFiles>
         <allFiles>所有文件</allFiles>
         <generatedByOn>由 %s 于 %s 生成</generatedByOn>
-        <installedPrograms>已安装程序 (%s)</installedPrograms>
+        <installedPrograms>已安装程序（%s）</installedPrograms>
         <startupPrograms>自启动程序</startupPrograms>
     </HTMLReport>
     <Misc>
@@ -451,7 +453,7 @@
         <btnYes>是</btnYes>
         <btnNo>否</btnNo>
         <btnClose>关闭</btnClose>
-        <statusTotalInfo>总计 %d 个程序占用空间 %s</statusTotalInfo>
+        <statusTotalInfo>共 %d 个程序，总大小 %s</statusTotalInfo>
         <statusUnknown>未知</statusUnknown>
         <statusRecentItems>最近安装</statusRecentItems>
         <statusRecentItemsTip>查看最近安装/修改的程序</statusRecentItemsTip>

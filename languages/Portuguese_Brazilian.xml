@@ -215,6 +215,7 @@
         <statusNothingFound>Nenhum resíduo foi encontrado.</statusNothingFound>
         <statusAllTracesRemoved>Todos os Rastreados Removidos</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Excluindo vestígios do programa...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Interrompendo a exclusão...</statusStoppingRemoval>
         <staticScanStatusFound>O Uninstall Tool detectou que os seguintes vestígios de programas ainda estão em seu computador. Reveja cuidadosamente e quando estiver pronto para remover os itens selecionados, clique em 'Concluir'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s foi removido com sucesso.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Todas os resíduos selecionados foram removidos com sucesso.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Deseja remover o Uninstall Tool de seu computador?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Deseja remover essa entrada?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Deseja remover essas entradas?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Os resíduos encontrados não serão removidos. Deseja fechar o assistente?</msgCancelWizard>
         <msgRemoveEntryDescription>Esta função vai remover apenas este item da lista. Nenhuma entrada residual do registo ou arquivo será excluída. Use essa função apenas em entradas inválidas ou obsoletas.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Falha ao excluir a entrada de registro deste item.\nProvavelmente você não tem permissão para acessá-lo.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Deseja forçar o cancelamento da desinstalação desse programa?</msgForceCancelWaiting>

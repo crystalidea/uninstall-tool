@@ -215,6 +215,7 @@
         <statusNothingFound>Inga spår hittades.</statusNothingFound>
         <statusAllTracesRemoved>Alla spår har raderats</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Tar bort spår av programmet...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Stoppar borttagningen...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool upptäckte att följande spår förblev kvar på din dator. Vänligen kontrollera dem noga och klicka sedan på 'Slutför' för att ta bort de markerade posterna.</staticScanStatusFound>
         <staticScanStatusRemoved>%s har tagits bort.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Är du säker att du vill ta bort Uninstall Tool från din dator?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Are you sure you want to remove this entry?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>De kvarlämnade spåren tas inte bort. Vill du stänga guiden?</msgCancelWizard>
         <msgRemoveEntryDescription>Funktion tar endast bort posten från listan.Inga kvarlämnade filer eller registerposter kommer att tas bort. Du bör endast använda denna funktion otillgängliga eller felaktiga poster.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Misslyckades att ta bort registerposten för denna post.\nDu har säkert inte tillgång till den.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Are you sure you want to force cancel uninstallation of this program?</msgForceCancelWaiting>

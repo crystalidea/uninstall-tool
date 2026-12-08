@@ -215,6 +215,7 @@
         <statusNothingFound>Proqramın heç bir hissəsi qalmayıb</statusNothingFound>
         <statusAllTracesRemoved>Proqramın bütün qalıqları silindi</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Elementlərin silinməsi...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Silinmənin dayandırılması...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool təyin etdi ki, bu proqram qalıqları hələ də kompüterinizdə qalmaqdadır. Seçilmiş elementləri silməmişdən öncə diqqətlə araşdırın və silinməyə hazır olduğunda "Sil" düyməsinə basın.</staticScanStatusFound>
         <staticScanStatusRemoved>%s Uğurla silindi</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Bütün seçilmiş elementlər silindi.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Uninstall Tool-u kompüterinizdən silmək istədiyinizə əminsiniz?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Davam etmək istəyirsiniz?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Həqiqətən bu yazıları silmək istəyirsiniz?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Tapılan proqram hissələri silinməyəcək. Pəncərəni bağlamaq istəyirsiniz?</msgCancelWizard>
         <msgRemoveEntryDescription>Bu funksiya proqramı, yalnız proqramlar siyahısından (Reyestrdən) siləcək. Heç bir fayl və ya Reyestr elementi silinməyəcək. Siz bu funksiyadan yalnız köhnəlmiş və ya xarab yazılar üçün istifadə etməlisiniz.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Reyestrdən yazıların silməsi uğursuz oldu. Ehtimal ki, bunu etmək üçün yetərli hüquqa malik deyilsiniz..</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Proqramın silinməsinin məcburi dayandırılmasını istəyirsiniz?</msgForceCancelWaiting>

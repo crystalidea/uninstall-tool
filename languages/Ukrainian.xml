@@ -215,6 +215,7 @@
         <statusNothingFound>Залишків програми не знайдено</statusNothingFound>
         <statusAllTracesRemoved>Всі залишки видалені</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Видалення залишків програми...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Зупинення видалення...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool виявила, що наступні залишки програми все ще залишаються на комп'ютері. Будь ласка, уважно перегляньте їх і коли будете готові видалити вибрані елементи, натисніть "Готово".</staticScanStatusFound>
         <staticScanStatusRemoved>%s успішно видалено з вашого комп'ютера.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Усі вибрані залишки успішно видалені.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Ви впевнені, що хочете видалити Uninstall Tool зі свого комп'ютера?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Ви впевнені, що хочете видалити цей запис?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Ви впевнені, що хочете видалити ці записи?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Знайдені залишки програми не буде видалено. Бажаєте закрити майстра видалення?</msgCancelWizard>
         <msgRemoveEntryDescription>Ця функція видаляє лише елемент зі списку. Жодні залишки реєстру або елементів файлової системи не буде видалено. Його слід використовувати лише для застарілих або недійсних записів списку.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Не вдалося видалити запис реєстру цього елемента. \nМожливо, у вас немає доступу, щоб зробити це.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Ви впевнені, що хочете примусово скасувати видалення цієї програми?</msgForceCancelWaiting>

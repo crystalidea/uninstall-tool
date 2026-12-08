@@ -215,6 +215,7 @@
         <statusNothingFound>لا يوجد اي اثار باقية.</statusNothingFound>
         <statusAllTracesRemoved>تم ازالة جميع اثار المخلفات</statusAllTracesRemoved>
         <statusDeletingProgramTraces>تم حذف مخلفات البرنامج</statusDeletingProgramTraces>
+        <statusStoppingRemoval>إيقاف الحذف</statusStoppingRemoval>
         <staticScanStatusFound>البرنامج وجد ان مخلفات البرنامج مازالت باقية في نظامك قم باعادة النظر جيدا و عندما تكون جاهز احذف المواد المحددة بالضغط على انهاء.</staticScanStatusFound>
         <staticScanStatusRemoved>تم ازالته بنجاح %s.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>تم ازالة كل البقايا المختارة بنجاح</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>هل انت متاكد من ازالة البرنامج من جهازك</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>هل تريد حذف مدخلات التسجيلات</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>هل تريد ازالة هذه الادخالات؟</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>المخلفات التي تم العثور عليها لن يتم حذفها هل تريد اغلاق المعالج</msgCancelWizard>
         <msgRemoveEntryDescription>هذه الخاصية ستقوم بازالة البرنامج فقط,بدون ازالة اي شيء من ملفات التسجيلات او من من الملفات المرتبطة مع النظام.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>فشل في حذف مدخلات التسجيلات لهذا العنصر \nربما لا تملك الصلاحية للتحكم به.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>هل انت متاكد من انك تريد فرض الغاء الغاء التثبيت لهذا البرنامج؟</msgForceCancelWaiting>

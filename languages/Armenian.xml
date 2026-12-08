@@ -215,6 +215,7 @@
         <statusNothingFound>Մնացորդներ չկան:</statusNothingFound>
         <statusAllTracesRemoved>Բոլոր ֆայլերը ջնջվել են</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Ֆայլերը ջնջվում են...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Ջնջումը դադարեցվում է...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool-ը հայտնաբերել է ֆայլեր, որոնք դեռ գտնվում են համակարգչում:</staticScanStatusFound>
         <staticScanStatusRemoved>%s-ը հաջողությամբ հեռացվեց:</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Բոլոր մնացորդ ֆայլերը ջնջվել են։</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Հեռացնե՞լ Uninstall Tool-ը Ձեր համակարգչից:</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Շարունակե՞լ:</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Ջնջե՞լ հետևյալ գրառումները։</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Գտնված մնացորդները չեն հեռացվի։ Ցանկանու՞մ եք փակել պատուհանը։</msgCancelWizard>
         <msgRemoveEntryDescription>Այս գործողությունը զուտ ջնջում է գրառումը ծրագրերի ցանկից: Գրանցամատյանի ոչ մի գրառում կամ ֆայլ չի ջնջվի:\nՕգտագործեք այս գործողությունը միայն հնացած կամ վնասված գրառումների համար:</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Գրանցամատյանի գրառումը չի ջնջվել: \nՀնարավոր է Դուք չունեք այն ջնջելու իրավունք:</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Համոզվա՞ծ եք, որ պետք է ստիպողաբար չեղարկել այս ծրագրի ապատեղադրումը:</msgForceCancelWaiting>

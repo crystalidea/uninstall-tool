@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageStrings version="3.5.9" LangID="1040,2064" Author="Rinaldo M. aka Whiteshark (dad428@hotmail.com)">
     <MainMenu>
         <mnuFile>&amp;File</mnuFile>
@@ -7,10 +7,10 @@
         <mnuAction>&amp;Azione</mnuAction>
         <mnuActionUninstall>&amp;Disinstalla programma...</mnuActionUninstall>
         <mnuActionModify>&amp;Modifica...</mnuActionModify>
-        <mnuActionDelete>&amp;Rimozione forzata programmi</mnuActionDelete>
+        <mnuActionDelete>&amp;Rimozione forzata</mnuActionDelete>
         <mnuActionDeleteBatch>Rimozione &amp;forzata batch</mnuActionDeleteBatch>
-        <mnuActionRemoveEntry>Rimuovi &amp;programmi</mnuActionRemoveEntry>
-        <mnuActionRemoveEntryBatch>Rimozione &amp;programmi batch</mnuActionRemoveEntryBatch>
+        <mnuActionRemoveEntry>Rimuovi &amp;voce</mnuActionRemoveEntry>
+        <mnuActionRemoveEntryBatch>Rimozione &amp;voci batch</mnuActionRemoveEntryBatch>
         <mnuTracedData>Dati tracciati</mnuTracedData>
         <mnuTracedDataAsXML>Visualizza come XML...</mnuTracedDataAsXML>
         <mnuTracedDataUndoTracing>Annulla tracciamento</mnuTracedDataUndoTracing>
@@ -51,7 +51,6 @@
         <mnuHelpCheckForUpdates>&amp;Cerca aggiornamenti...</mnuHelpCheckForUpdates>
         <mnuHelpAbout>I&amp;nfo programma...</mnuHelpAbout>
     </MainMenu>
-
     <ListCtrl>
         <columnProgramName>Nome programma</columnProgramName>
         <columnSize>Dimensioni</columnSize>
@@ -76,7 +75,6 @@
         <staticNoStartupItemsTip>È possibile &lt;a&gt;aggiungere manualmente un nuovo programma&lt;/a&gt;</staticNoStartupItemsTip>
         <mark32bitItem>(32-bit)</mark32bitItem>
     </ListCtrl>
-
     <ToolBar>
         <btnUninstaller>Disinstallazione</btnUninstaller>
         <btnUninstallerToolTip>Disinstalla programmi esistenti o installa e traccia l'installazione di nuovo software</btnUninstallerToolTip>
@@ -89,7 +87,6 @@
         <btnHelp>Aiuto</btnHelp>
         <btnHelpToolTip>Guida in linea programma</btnHelpToolTip>
     </ToolBar>
-
     <SecondaryToolbar>
         <btnApps>Applicazioni</btnApps>
         <btnAppsToolTip>Applicazioni</btnAppsToolTip>
@@ -104,7 +101,6 @@
         <btnInstallAndTrace>Installazione tracciata</btnInstallAndTrace>
         <btnInstallAndTraceTooltip>Installa un nuovo programma tracciando tutte le modifiche apportate al file system ed al registro</btnInstallAndTraceTooltip>
     </SecondaryToolbar>
-
     <ExplorerBar>
         <itemUninstallIt>Disinstalla</itemUninstallIt>
         <itemModifyIt>Modifica</itemModifyIt>
@@ -154,7 +150,6 @@
         <itemSourceWindowsTask>Attività Windows pianificate all'accesso</itemSourceWindowsTask>
         <itemSourceWindowStoreTask>Attività avvio App Microsoft Store</itemSourceWindowStoreTask>
     </ExplorerBar>
-
     <DlgAddNewStartupProgram>
         <DlgAddNewStartupProgramCaption>Aggiungi nuovo programma all'avvio</DlgAddNewStartupProgramCaption>
         <labelStartupType>Tipo di avvio:</labelStartupType>
@@ -164,13 +159,12 @@
         <filterAllFiles>Tutti i file</filterAllFiles>
         <checkHighestPriviledges>Avvia attività con il massimo privilegio</checkHighestPriviledges>
     </DlgAddNewStartupProgram>
-
     <DlgPreferences>
         <DlgPreferencesCaption>Impostazioni</DlgPreferencesCaption>
         <!-- general -->
         <categoryGeneral>Generale</categoryGeneral>
         <checkSkipUAC>Usa Utilità di pianificazione di Windows per aggirare la richiesta di consenso dell'User Account Control (quando serve)</checkSkipUAC>
-        <checkSkipUACHelpText>L'attivazione di questa opzione, permette all'avvio di Uninstall Tool di aggirare la conferma UAC ("Vuoi consentire a questa app di apportare modifiche al tuo dispositivo?").\nL'opzione può essere molto utile avviando Uninstall Tool molto spesso.\n\nQuando è attivata, Uninstall Tool crea una attività privilegiata nell'utilità di pianificazione di Windows che viene eseguito ogni volta che si lancia l'app. \n\nApplicabile a Windows Vista e successivi con UAC attivato.</checkSkipUACHelpText>
+        <checkSkipUACHelpText>L'attivazione di questa opzione, permette all'avvio di Uninstall Tool di aggirare la conferma UAC ("Vuoi consentire a questa app di apportare modifiche al tuo dispositivo?").\nL'opzione può essere molto utile avviando Uninstall Tool molto spesso.\n\nQuando è attivata, Uninstall Tool crea un'attività privilegiata nell'utilità di pianificazione di Windows che viene eseguita ogni volta che si lancia l'app.</checkSkipUACHelpText>
         <checkCheckForUpdates>Cerca aggiornamenti all'avvio del programma</checkCheckForUpdates>
         <checkCheckForBetaVersions>Cerca anche versioni beta</checkCheckForBetaVersions>
         <staticInterfaceLanguage>Lingua:</staticInterfaceLanguage>
@@ -184,7 +178,7 @@
         <checkSmallIcons>Elenco applicazioni compatto</checkSmallIcons>
         <checkMark32bitApps>Evidenzia applicazioni 32 bit</checkMark32bitApps>
         <frameColorScheme>Tema interfaccia</frameColorScheme>
-        <colorSchemeAuto>Adatta a tema/chiaro scuro di Windows</colorSchemeAuto>
+        <colorSchemeAuto>Adatta a tema chiaro/scuro Windows</colorSchemeAuto>
         <colorSchemeLight>Tema chiaro (predefinito)</colorSchemeLight>
         <colorSchemeDark>Tema scuro</colorSchemeDark>
         <!-- Uninstaller -->
@@ -193,7 +187,7 @@
         <comboItemTreeUpdatesCollapsed>Raggruppa all'avvio</comboItemTreeUpdatesCollapsed>
         <comboItemTreeUpdatesExpanded>Espandi all'avvio</comboItemTreeUpdatesExpanded>
         <comboItemTreeUpdatesAlwaysExpanded>Espandi sempre</comboItemTreeUpdatesAlwaysExpanded>
-        <subitemsHelpText>Gli elementi dipendenti si possono espandere o raggruppare con il mouse o usando i tasti sinistro e destro della tastiera. \n\nL'opzione consigliata è 'Espandi all'avvio', ma è possibile scegliere 'Espandi all'avvio' per visualizzare subito tutti gli aggiornamenti. \nGli utenti abituati ad usare le versioni di Uninstall Tool precedenti alla 3.3 possono scegliere 'Espandi sempre', che disattiva la funzione espandi/raggruppa. \n\nUsando il filtro di ricerca gli elementi raggruppati vengono automaticamente espansi se uno o più elementi dipendenti corrispondono al filtro.</subitemsHelpText>
+        <subitemsHelpText>Gli elementi dipendenti si possono espandere o raggruppare con il mouse o usando i tasti sinistro e destro della tastiera. \n\nL'opzione consigliata è 'Raggruppa all'avvio', ma è possibile scegliere 'Espandi all'avvio' per visualizzare subito tutti gli aggiornamenti. \nGli utenti abituati ad usare le versioni di Uninstall Tool precedenti alla 3.3 possono scegliere 'Espandi sempre', che disattiva la funzione espandi/raggruppa. \n\nUsando il filtro di ricerca gli elementi raggruppati vengono automaticamente espansi se uno o più elementi dipendenti corrispondono al filtro.</subitemsHelpText>
         <staticRecentlyInstalled>Programmi installati di recente:</staticRecentlyInstalled>
         <checkDisplayPopup>Visualizza finestra applicazioni installate di recente</checkDisplayPopup>
         <checkHighlighRecent>Evidenzia programmi installati di recente</checkHighlighRecent>
@@ -205,10 +199,9 @@
         <comboItemWizardOption2>Avvia automaticamente</comboItemWizardOption2>
         <comboItemWizardOption3>Disattiva</comboItemWizardOption3>
     </DlgPreferences>
-
     <UninstallWizard>
-        <UninstallWizardLocalizedName>Procedura guidata disinstallazione disinstallazione</UninstallWizardLocalizedName>
-        <UninstallWizardCaption>Procedura disinstallazione™ - Rimozione tracce di %s</UninstallWizardCaption>
+        <UninstallWizardLocalizedName>Procedura guidata disinstallazione</UninstallWizardLocalizedName>
+        <UninstallWizardCaption>Procedura guidata disinstallazione™ - Rimozione tracce di %s</UninstallWizardCaption>
         <captionQuestionUninstall>Vuoi disinstallare '%s'?</captionQuestionUninstall>
         <captionQuestionUninstallBatch>Vuoi disinstallare le '%u' applicazioni selezionate?</captionQuestionUninstallBatch>
         <captionUninstalling>Disinstallazione di %s...</captionUninstalling>
@@ -222,6 +215,7 @@
         <statusNothingFound>Nessuna traccia residua rilevata</statusNothingFound>
         <statusAllTracesRemoved>Tutte le tracce sono state rimosse</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Eliminazione tracce programma...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Interruzione eliminazione...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool ha rilevato le seguenti tracce residue del programma rimaste nel computer.\nEsaminale con attenzione e quando sei pronto per la rimozione degli elementi selezionati fai clic su 'Fine'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s è stato correttamente rimosso.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Tutti i residui selezionati sono stati rimossi correttamente.</staticScanStatusRemovedBatch>
@@ -233,26 +227,23 @@
         <treeItemFileSystem>File system (%d elementi)</treeItemFileSystem>
         <treeItemRegistry>Registro (%d elementi)</treeItemRegistry>
         <treeItemPopopMenuBrowse>Sfoglia...</treeItemPopopMenuBrowse>
-        <staticOverallInfo>Nel computer sono presenti '%d' file (%s) e '%d' voci registro</staticOverallInfo>
+        <staticOverallInfo>Nel computer sono ancora presenti '%d' file (%s) e '%d' voci registro</staticOverallInfo>
         <btnFinish>Fine</btnFinish>
         <btnCancel>Annulla</btnCancel>
         <btnClose>Chiudi</btnClose>
         <btnUninstall>Disinstalla</btnUninstall>
     </UninstallWizard>
-
     <DelayedFilesRemovalDialog>
         <Title>Alcuni file non sono stati eliminati</Title>
         <Instruction1>I seguenti file non sono stati eliminati perché usati dal sistema:</Instruction1>
         <Instruction2>Questi file verranno automaticamente rimossi al prossimo avvio del sistema.</Instruction2>
         <btnReboot>Riavvia</btnReboot>
     </DelayedFilesRemovalDialog>
-
     <RunningProcessesDialog>
         <Title>Vuoi chiudere forzatamente i processi in funzione?</Title>
         <Instruction1>Sono stati rilevati i seguenti processi:</Instruction1>
         <Instruction2>Ti consigliamo di terminarli manualmente prima della rimozione, anche se la procedura guidata disinstallazione può terminarli forzatamente.</Instruction2>
     </RunningProcessesDialog>
-
     <InstallTracker>
         <InstallTrackerLocalizedName>Tracciamento installazione</InstallTrackerLocalizedName>
         <Title>Installazione tracciata di un programma</Title>
@@ -293,7 +284,7 @@
         <logStartingServiceError1>Errore: il servizio 'CisUtMonitor' è ancora in fase di arresto</logStartingServiceError1>
         <logStartingServiceError2>Errore: l'avvio di 'CisUtMonitor' è scaduto</logStartingServiceError2>
         <logStartingServiceError3>Errore: impossibile avviare il servizio 'CisUtMonitor' (errore '%u')</logStartingServiceError3>
-        <logStartingServiceError4>Errore: impossibile aprire il servizio 'CisUtMonitor'.\nReinstalla il programma.</logStartingServiceError4>
+        <logStartingServiceError4>Errore: impossibile aprire il servizio 'CisUtMonitor'. Reinstalla il programma.</logStartingServiceError4>
         <logServiceStopped>Servizio tracciamento arrestato</logServiceStopped>
         <logServiceStopError>Errore: arresto del servizio tracciamento non riuscito</logServiceStopError>
         <logServiceVersion>Versione servizio: 0x%x</logServiceVersion>
@@ -317,36 +308,30 @@
         <logMSIServiceError2>Errore: impossibile avviare il servizio MSI</logMSIServiceError2>
         <logMSIServiceError3>Errore: impossibile verificare lo stato del servizio MSI</logMSIServiceError3>
     </InstallTracker>
-
     <InstallTrackerCustomEntryDialog>
         <Title>Non sono state rilevate nuove voci di installazione durante il tracciamento.\nGeneralmente significa che il programma non è stato correttamente installato, ma se sei sicuro che l'installazione sia andata a buon fine potresti creare un nuovo programma personalizzato nell'elenco delle applicazioni.\nTutte le tracce attualmente rilevate verranno associate ad esso.</Title>
         <staticName>Nome:</staticName>
         <checkCreateCustomEntry>Crea un elemento personalizzato nell'elenco</checkCreateCustomEntry>
     </InstallTrackerCustomEntryDialog>
-
     <InstallTrackerMultipleEntries>
         <Caption>Rilevate voci di installazione multiple</Caption>
         <Title>Sono state rilevate voci di installazione multiple nel registro di Windows dopo l'installazione. Seleziona l'elemento principale da visualizzare nell'elenco delle applicazioni con un'icona speciale nella colonna 'Tracciato'.\nConsidera che rimuovendo i dati tracciati dell'elemento principale, Uninstall Tool rimuoverà anche i dati tracciati di tutti gli elementi che ne dipendono.</Title>
         <btnSelect>Seleziona</btnSelect>
     </InstallTrackerMultipleEntries>
-
     <TracedXMLDialog>
         <TracedXMLDialogCaption>%s dati tracciati</TracedXMLDialogCaption>
     </TracedXMLDialog>
-
     <DependentItemsDialog>
         <Title>Disinstalla '%s'</Title>
         <Instruction>Vuoi rimuovere anche gli elementi che ne dipendono?</Instruction>
         <Footer>Hai installato '%s' con il tracciamento di Install Tracker attivato e gli elementi soprastanti sono stati installati anch'essi.\nSignifica che usando la procedura guidata disinstallazione ogni componente dipendente tracciato verrà anch'esso rimosso. Selezionando la rimozione del solo elemento attuale, i dati del tracciamento verranno ignorati e la procedura guidata disinstallazione effettuerà la scansione per la ricerca di rimanenze relative a questo programma.</Footer>
         <btnOnlyCurrent>Solo %s</btnOnlyCurrent>
     </DependentItemsDialog>
-
     <RelatedItemsDialog>
         <Title>Disinstalla '%s'</Title>
         <Instruction>Le seguenti applicazioni sono relative il che significa disinstallandole rimuoverai tutte le altre.\nVuoi rimuovere tutte queste applicazioni?</Instruction>
         <btnUninstallAll>Disinstalla tutte</btnUninstallAll>
     </RelatedItemsDialog>
-
     <UninstallWizardConfirmation>
         <staticConfirm>Il disinstallatore incorporato ha completato il suo lavoro. Vuoi eseguire una scansione approfondita del registro di sistema e del file system per cercare voci di registro e file inutili residui?</staticConfirm>
         <learnMoreAboutWizard>Altre info su procedura guidata disinstallazione</learnMoreAboutWizard>
@@ -354,7 +339,6 @@
         <btnNo>No</btnNo>
         <checkDontAskAgain>Ricorda la mia scelta e non chiederlo più (si può modificare in Impostazioni)</checkDontAskAgain>
     </UninstallWizardConfirmation>
-
     <DlgAbout>
         <DlgAboutCaption>Info su Uninstall Tool</DlgAboutCaption>
         <staticWebSite>Sito web</staticWebSite>
@@ -364,7 +348,6 @@
         <staticRegisteredTo>Questo prodotto è registrato a:</staticRegisteredTo>
         <staticChangeKey>Modifica codice licenza</staticChangeKey>
     </DlgAbout>
-
     <UnregDlg>
         <UnregDlgReminder>Avviso sul periodo di prova</UnregDlgReminder>
         <UnregDlgExpired>Periodo di prova scaduto</UnregDlgExpired>
@@ -374,14 +357,12 @@
         <staticDaysLeft>'%d' giorni di prova rimanenti</staticDaysLeft>
         <btnBuyNow>Acquista</btnBuyNow>
     </UnregDlg>
-
     <EnterKeyDlg>
         <EnterKeyDlgCaption>Attivazione di Uninstall Tool</EnterKeyDlgCaption>
         <Title>Inserisci nome e codice riportati nell'email di registrazione:</Title>
         <staticName>Nome:</staticName>
         <staticKey>Codice:</staticKey>
     </EnterKeyDlg>
-
     <Messages>
         <!-- messages related to Uninstaller -->
         <msgUninstallFailed>Disinstallazione non riuscita.\nVuoi rimuovere le voci del programma dal registro ed eliminare i relativi file?</msgUninstallFailed>
@@ -399,8 +380,9 @@
         <msgRemoveUninstallTool>Vuoi rimuovere Uninstall Tool dal computer?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Vuoi rimuovere questo elemento?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Vuoi rimuovere questi elementi?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Le tracce residue rilevate non verranno rimosse.\nVuoi chiudere la procedura guidata?</msgCancelWizard>
         <msgRemoveEntryDescription>Questa azione rimuoverà solo le voci dall'elenco.\nNon verranno eliminati elementi residui nel registro o nel file system.\nDovrebbe essere usata solo con elementi obsoleti o non validi.</msgRemoveEntryDescription>
-        <msgRemoveEntryFailed>Eliminazione della voci del registro di questo elemento non riuscita.\nProbabilmente non hai i permessi sufficienti per farlo.</msgRemoveEntryFailed>
+        <msgRemoveEntryFailed>Eliminazione delle voci del registro di questo elemento non riuscita.\nProbabilmente non hai i permessi sufficienti per farlo.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Vuoi forzare l'annullamento della disinstallazione di questo programma?</msgForceCancelWaiting>
         <msgForceCancelWaitingFooter>L'annullamento forzato dovrebbe essere eseguito solo se il disinstallatore predefinito del programma si è bloccato o se è necessario interrompere urgentemente tutti i processi di disinstallazione in corso. L'annullamento corretto dovrebbe essere effettuato tramite il disinstallatore predefinito del programma, poiché l'annullamento forzato potrebbe produrre effetti imprevedibili.</msgForceCancelWaitingFooter>
         <!-- messages related to Install Tracker -->
@@ -451,22 +433,19 @@
         <msgUninstallingMyself>Vuoi rimuovere le impostazioni di Uninstall Tool e tutti i dati relativi alle installazioni tracciate?</msgUninstallingMyself>
         <msgUnableToCreateFile>Impossibile creare il file:\n%s</msgUnableToCreateFile>
     </Messages>
-
     <Trial>
         <txtUnregisteredBig>VERSIONE NON REGISTRATA</txtUnregisteredBig>
         <msgNotAvailableInTrial>Questa funzione è disponibile solo nella versione registrata.</msgNotAvailableInTrial>
         <msgNotAvailableInTrial2>È possibile salvare i dati relativi ai residui ed eliminarli in seguito usando la funzione di rimozione forzata per l'elemento '%s' nell'elenco.</msgNotAvailableInTrial2>
         <checkDeleteDataLater>Salva ed elimina in futuro i dati relativi ai residui</checkDeleteDataLater>
     </Trial>
-
     <HTMLReport>
         <htmlFiles>File HTML</htmlFiles>
         <allFiles>Tutti i file</allFiles>
-        <generatedByOn>Generato da %s in %s</generatedByOn>
+        <generatedByOn>Generato da %s il %s</generatedByOn>
         <installedPrograms>Programmi installati (%s)</installedPrograms>
         <startupPrograms>Esecuzioni automatiche</startupPrograms>
     </HTMLReport>
-
     <Misc>
         <btnOK>OK</btnOK>
         <btnCancel>Annulla</btnCancel>
@@ -486,16 +465,14 @@
         <WindowsUpdatesText>Aggiornamenti di Windows</WindowsUpdatesText>
         <UninstallToolDescription>Disinstallazione completa di programmi. Installazione tracciata programmi. Gestione esecuzioni automatiche</UninstallToolDescription>
     </Misc>
-
     <ShellExtension>
         <InstallWithInstallTracker>Installa e traccia con Install Tracker...</InstallWithInstallTracker>
         <InstallWithInstallTrackerTip>Installa un programma tracciando tutte le modifiche apportate al computer</InstallWithInstallTrackerTip>
-        <InstallWithInstallTrackerShort>Installa con Install Tacker</InstallWithInstallTrackerShort>
+        <InstallWithInstallTrackerShort>Installa con Install Tracker</InstallWithInstallTrackerShort>
         <uninstallWithUninstallTool>Disinstalla con Uninstall Tool</uninstallWithUninstallTool>
         <uninstallWithUninstallToolFailed>Impossibile rilevare alcuna applicazione in base al collegamento fornito:</uninstallWithUninstallToolFailed>
         <uninstallWithUninstallToolConfirm>Vuoi rimuovere completamente '%s' e tutti i suoi componenti?</uninstallWithUninstallToolConfirm>
     </ShellExtension>
-
     <UnhandledExceptionHandler>
         <!-- note for translators: please leave all %x% place-holders in strings. Use \n symbol for long lines. -->
         <msgTitleTemplate>%app_name% - Eccezione non gestita</msgTitleTemplate>
@@ -504,7 +481,6 @@
         <MailBodyTemplate>Salve Supporto.\n\nHo un problema con '%app_name%'.\nAllegato crash dump.\n(non dimenticare di allegare il file '%dump_file%')\n\nLa mia versione di Windows è %winver% e le azioni compiute quando si è verificato il problema sono... (fornisci di seguito una dettagliata descrizione)</MailBodyTemplate>
         <btnSend>Invia segnalazione (consigliato)</btnSend>
     </UnhandledExceptionHandler>
-
     <Setup>
         <other_tasks>Altri processi:</other_tasks>
         <install_service>Installa servizio tracciamento (funzione 'Installa e traccia')</install_service>

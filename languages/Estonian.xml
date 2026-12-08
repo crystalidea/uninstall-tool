@@ -215,6 +215,7 @@
         <statusNothingFound>Pole leitud ühtegi alles jäänud jälge.</statusNothingFound>
         <statusAllTracesRemoved>Kõik jäljed on kustutatud</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Kustutan programmi jälgi...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Peatan kustutamise...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool avastas et selle programmi jälgi ikka veel sinu arvutis. Palun vaata neid tähelepanekult ning kui te olete valmis neid üksusi eemaldama vajutage 'Lõpeta'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s on edukalt eemaldatud.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Kas oled kindel et soovid Uninstall Tool-i eemaldada oma arvutist?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Oled sa kindel et soovid eemaldada selle sisestuse?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Alles jäänud jäljed jäävad eemaldamata. Kas soovid akna sulgeda?</msgCancelWizard>
         <msgRemoveEntryDescription>See funktsioon ainult eemaldab selle tegumi lehelt. Mingid registri jäänukid või faili süsteemi ühikud kustutakse. Sa peaksid seda funktsiooni kasutama ainult vananenud või vigase sisestus loendi puhul.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Tekkis tõrge selle sisestuse kustutamisel. \nSul puudub õigus seda teha.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Oled sa kinnel ot soovid katekstada selle programmi jõulise eemaldamise?</msgForceCancelWaiting>

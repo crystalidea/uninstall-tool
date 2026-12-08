@@ -28,7 +28,7 @@
         <mnuViewMainToolbarButtonLabels>아이콘 밑에 이름 보이기</mnuViewMainToolbarButtonLabels>
         <mnuViewSecondaryToolbar>추가 도구 표시줄</mnuViewSecondaryToolbar>
         <mnuViewRefresh>새로 고침(&amp;R)</mnuViewRefresh>
-        <mnuViewListColumnsReset>열 초기화</mnuViewListColumnsReset>
+        <mnuViewListColumnsReset>열 재설정</mnuViewListColumnsReset>
         <mnuViewLanguage>인터페이스 언어</mnuViewLanguage>
         <mnuTools>도구(&amp;T)</mnuTools>
         <mnuToolsSystemTools>시스템 도구</mnuToolsSystemTools>
@@ -110,7 +110,7 @@
         <itemBatchLimitationWarning>%u개 항목을 선택했지만 일괄 작업의 최대 항목 수가 %u개로 제한됩니다</itemBatchLimitationWarning>
         <itemCancelWaiting>취소</itemCancelWaiting>
         <itemSearch>검색</itemSearch>
-        <itemShortSearchTip>프로그램을 찾으려면 입력</itemShortSearchTip>
+        <itemShortSearchTip>프로그램을 찾으려면 입력하세요</itemShortSearchTip>
         <itemVersion>버전:</itemVersion>
         <itemInstalledOn>설치/업데이트 날짜:</itemInstalledOn>
         <itemPublisher>제작사:</itemPublisher>
@@ -177,8 +177,8 @@
         <categoryAppList>응용 프로그램 목록</categoryAppList>
         <checkSmallIcons>앱에서 목록 압축</checkSmallIcons>
         <checkMark32bitApps>32비트 앱 표시</checkMark32bitApps>
-        <frameColorScheme>색 구성표</frameColorScheme>
-        <colorSchemeAuto>Windows 밝은/어두운 모드와 일치</colorSchemeAuto>
+        <frameColorScheme>색상 구성표</frameColorScheme>
+        <colorSchemeAuto>Windows의 밝은 모드/어두운 모드와 일치</colorSchemeAuto>
         <colorSchemeLight>밝은 모드 (기본값)</colorSchemeLight>
         <colorSchemeDark>어두운 모드</colorSchemeDark>
         <!-- Uninstaller -->
@@ -215,10 +215,11 @@
         <statusNothingFound>남은 흔적 찌꺼기를 찾을 수 없습니다.</statusNothingFound>
         <statusAllTracesRemoved>모든 흔적이 제거되었습니다</statusAllTracesRemoved>
         <statusDeletingProgramTraces>프로그램 흔적 삭제 중...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>삭제를 중지하는 중...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool이 컴퓨터에 다음 프로그램 흔적이 여전히 남아 있음을 감지했습니다. 해당 항목을 주의 깊게 검토한 후 선택한 항목을 제거할 준비가 되었으면 '마침'을 클릭하세요.</staticScanStatusFound>
         <staticScanStatusRemoved>%s이(가) 성공적으로 제거되었습니다.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>선택한 나머지 항목이 모두 제거되었습니다.</staticScanStatusRemovedBatch>
-        <staticScanStatusGeneratingTracesList>흔적 목록을 생성하는 중</staticScanStatusGeneratingTracesList>
+        <staticScanStatusGeneratingTracesList>흔적 목록 생성 중...</staticScanStatusGeneratingTracesList>
         <staticHyperlinkRemovalLog>제거 로그 저장</staticHyperlinkRemovalLog>
         <staticHyperlinkRemovalLogTooltip>상세 제거 로그를 파일로 저장</staticHyperlinkRemovalLogTooltip>
         <staticHyperlinkExport>XML로 내보내기</staticHyperlinkExport>
@@ -364,7 +365,7 @@
     </EnterKeyDlg>
     <Messages>
         <!-- messages related to Uninstaller -->
-        <msgUninstallFailed>제거 프로세스에 실패했습니다. \n레지스트리에서 이 프로그램 항목을 정리하고 파일을 정리하시겠습니까?</msgUninstallFailed>
+        <msgUninstallFailed>제거 프로세스에 실패했습니다. \n레지스트리에서 이 프로그램 항목을 지우고 파일을 정리하시겠습니까?</msgUninstallFailed>
         <msgForceRemovalTitle>'%s' 강제 제거</msgForceRemovalTitle>
         <msgForceRemovalTitleBatch>일괄 강제 제거</msgForceRemovalTitleBatch>
         <msgForceRemovalQuestion>이 프로그램의 강제 제거를 수행하시겠습니까?</msgForceRemovalQuestion>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>사용자의 컴퓨터에서 Uninstall Tool을 제거하시겠습니까?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>이 항목을 제거하시겠습니까?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>이 항목을 제거하시겠습니까?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>발견된 남은 항목은 삭제되지 않습니다. 마법사를 닫으시겠습니까?</msgCancelWizard>
         <msgRemoveEntryDescription>이 기능은 목록에서 항목만 제거합니다. 남은 레지스트리 또는 파일 시스템 항목은 삭제되지 않습니다. 사용되지 않거나 잘못된 목록 항목에만 사용해야 합니다.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>이 항목의 레지스트리 항목을 삭제하지 못했습니다. \n접근 권한이 없을 수 있습니다.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>이 프로그램의 제거를 강제로 취소하시겠습니까?</msgForceCancelWaiting>
@@ -440,7 +442,7 @@
     <HTMLReport>
         <htmlFiles>HTML 파일</htmlFiles>
         <allFiles>모든 파일</allFiles>
-        <generatedByOn>%s 에 의해 %s 에 생성됨</generatedByOn>
+        <generatedByOn>%s에 의해 %s에 생성됨</generatedByOn>
         <installedPrograms>설치한 프로그램 (%s)</installedPrograms>
         <startupPrograms>시작 프로그램</startupPrograms>
     </HTMLReport>

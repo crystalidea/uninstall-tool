@@ -215,6 +215,7 @@
         <statusNothingFound>Keine Überreste gefunden.</statusNothingFound>
         <statusAllTracesRemoved>Alle Überreste entfernt</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Überreste werden gelöscht...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Löschvorgang wird gestoppt...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool hat festgestellt, dass die folgenden Überreste noch auf dem Computer vorhanden sind. Bitte nach sorgfältiger Überprüfung zum Entfernen der Elemente auf 'Fertigstellen' klicken.</staticScanStatusFound>
         <staticScanStatusRemoved>%s wurde erfolgreich deinstalliert.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Alle ausgewählten Überreste wurden erfolgreich entfernt.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Soll das Uninstall Tool wirklich vom Computer entfernt werden?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Soll dieser Eintrag wirklich entfernt werden?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Sollen diese Einträge wirklich entfernt werden?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Die gefundenen Überreste werden nicht entfernt. Soll der Assistent geschlossen werden?</msgCancelWizard>
         <msgRemoveEntryDescription>Diese Funktion entfernt ein Element nur aus der Liste. Es werden keine übrig gebliebenen Registrierungseinträge oder Dateien gelöscht. Sie sollte nur für veraltete oder ungültige Listeneinträge verwendet werden.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Der Registrierungseintrag für dieses Element konnte nicht gelöscht werden. \nWahrscheinlich fehlen die Zugriffsrechte.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Soll die Deinstallation dieser Anwendung wirklich abgebrochen werden?</msgForceCancelWaiting>

@@ -215,6 +215,7 @@
         <statusNothingFound>Nav atliekas pēdas atrasts.</statusNothingFound>
         <statusAllTracesRemoved>Visas pēdas Noņemts</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Dzēšanas programmu pēdas...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Dzēšanas apturēšana...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool konstatē, ka šādas programmas pēdas saglabājušās datorā. Lūdzu, pārskatiet tos uzmanīgi un, kad esat gatavs noņemt atlasītos vienumus, noklikšķiniet uz "Apdare".</staticScanStatusFound>
         <staticScanStatusRemoved>%s ir veiksmīgi noņemts.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Visi atlasītie pārpalikumi ir veiksmīgi noņemts.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Vai Jūs tiešām vēlaties aizvākt Uninstall Tool no datora?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Vai tiešām vēlaties dzēst šo ierakstu?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Vai tiešām vēlaties noņemt šos ierakstus?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Atrastās pēdas netiks izdzēstas. Vai vēlaties aizvērt vedni?</msgCancelWizard>
         <msgRemoveEntryDescription>Šī funkcija būs tikai noņemtu vienumu no saraksta. Nē atliekas reģistra vai failu sistēmas vienumi tiks dzēsti. Jums vajadzētu izmantot šo funkciju tikai uz novecojušiem vai nederīgu saraksta ierakstiem.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Neizdevās izdzēst reģistra ierakstu, šajā postenī. \nJūs, iespējams, nav pieejama, lai to izdarītu.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Vai tiešām vēlaties piespiest atcelt atinstalēšanu šīs programmas?</msgForceCancelWaiting>

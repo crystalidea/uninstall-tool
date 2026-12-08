@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageStrings version="3.8.2" LangID="1049" Author="Denis Mikhailov">
+<LanguageStrings version="3.8.3" LangID="1049" Author="Denis Mikhailov">
     <MainMenu>
         <mnuFile>&amp;Файл</mnuFile>
         <mnuFileExport>&amp;Экспортировать список в HTML...</mnuFileExport>
@@ -215,6 +215,7 @@
         <statusNothingFound>Никаких остатков программы не осталось</statusNothingFound>
         <statusAllTracesRemoved>Все остатки программы удалены</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Удаление элементов...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Остановка удаления...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool обнаружила, что следующие части данной программы все еще остались на вашем компьютере. Просмотрите внимательно выбранные элементы прежде, чем вы их решите удалить, нажав кнопку 'Удалить'.</staticScanStatusFound>
         <staticScanStatusRemoved>Программа %s успешно удалена с вашего компьютера</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Все выбранные элементы были удалены.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Вы действительно хотите удалить Uninstall Tool с вашего компьютера?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Удалить запись из списка программ?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Вы действительно хотите удалить эти записи?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Найденные остатки не будут удалены. Закрыть Мастер удаления?</msgCancelWizard>
         <msgRemoveEntryDescription>Эта функция всего только удалит эту запись из списка программ (из реестра). Никаких файлов или элементов реестра удалено не будет. Вы должны использовать эту функцию для устаревших или ошибочных записей.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Удаление записи из реестра не произошло. \nСкорее всего у вас недостаточно прав для этого.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Вы действительно хотите прервать деинсталляцию программы?</msgForceCancelWaiting>
@@ -482,6 +484,7 @@
     <Setup>
         <other_tasks>Другие действия:</other_tasks>
         <install_service>Устанавливать сервис слежения за установкой программ (без него слежение за установкой программ будет недоступно)</install_service>
+        <shell_ext>Добавлять команды Uninstall Tool в контекстное меню Проводника Windows</shell_ext>
         <installing_driver>Установка драйвера режима ядра...</installing_driver>
         <ut_initializing>Инициализация приложения...</ut_initializing>
         <pin_to_taskbar_text>Закрепить Uninstall Tool на панели задач</pin_to_taskbar_text>

@@ -215,6 +215,7 @@
         <statusNothingFound>Δεν βρέθηκαν κατάλοιπα.</statusNothingFound>
         <statusAllTracesRemoved>Όλα τα Κατάλοιπα Αφαιρέθηκαν</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Διαγραφή κατάλοιπων προγράμματος...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Διακοπή διαγραφής...</statusStoppingRemoval>
         <staticScanStatusFound>Το Εργαλείο Απεγκατάστασης εντόπισε ότι απέμειναν κατάλοιπα του προγράμματος στον Η/Υ σας. Παρακαλώ δείτε τα προσεκτικά και όταν επιλέξετε τα στοιχεία προς αφαίρεση, πατήστε 'Τέλος'.</staticScanStatusFound>
         <staticScanStatusRemoved>Το %s αφαιρέθηκε επιτυχώς.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Όλα τα επιλεγμένα κατάλοιπα αφαιρέθηκαν επιτυχώς.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Σίγουρα θέλετε αφαίρεση του Εργαλείου Απεγκατάστασης από τον Η/Υ;</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>&gt;Σίγουρα θέλετε αφαίρεση αυτής της καταχώρησης;</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Σίγουρα θέλετε αφαίρεση αυτών των καταχωρήσεων?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Τα κατάλοιπα που βρέθηκαν δεν θα αφαιρεθούν. Θέλετε να κλείσετε τον οδηγό;</msgCancelWizard>
         <msgRemoveEntryDescription>Η λειτουργία αφαιρεί μόνο αυτό το στοιχείο από τη λίστα. Δεν διαγράφει τα κατάλοιπα αρχεία ή καταχωρήσεις μητρώου. Χρησιμοποιήστε αυτή τη λειτουργία μόνο σε παλιές ή άκυρες καταχωρήσεις.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Αποτυχία διαγραφής καταχώρησης μητρώου στοιχείου. \nΊσως δεν έχετε δικαιώματα πρόσβασης.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Σίγουρα θέλετε υποχρεωτική ακύρωση απεγκατάστασης του προγράμματος ;</msgForceCancelWaiting>

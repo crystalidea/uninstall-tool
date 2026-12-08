@@ -215,6 +215,7 @@
         <statusNothingFound>Няма остатъчни следи.</statusNothingFound>
         <statusAllTracesRemoved>Всички следи са изтрити</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Изтриване на следи от програмата...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Спиране на изтриването...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool откри, че следните програмни следи все още са на вашия компютър. Прегледайте ги внимателно и след като сте готови да премахнете избраните елементи, щракнете върху 'Финиш'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s беше премахната успешно.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Всички избрани остатъци бяха премахнати успешно.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Наистина ли искате да премахнете Uninstall Tool от вашия компютър?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Наистина ли искате да премахнете този запис?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Наистина ли искате да премахнете тези записи?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Намерените остатъчни следи няма да бъдат премахнати. Искате ли да затворите съветника?</msgCancelWizard>
         <msgRemoveEntryDescription>Тази функция само ще премахне елемента от списъка. Няма да бъдат изтрити елементи от файловата система и регистъра. Тази функция трябва да се използва само за остарели или невалидни записи.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Неуспешно изтриване на записа на този елемент в регистъра. \nМоже би нямате права да го направите.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Наистина ли искате силово да отмените деинсталирането на тази програма?</msgForceCancelWaiting>

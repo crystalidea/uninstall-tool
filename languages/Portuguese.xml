@@ -4,21 +4,21 @@
         <mnuFile>&amp;Arquivo</mnuFile>
         <mnuFileExport>&amp;Exportar para HTML...</mnuFileExport>
         <mnuFileExit>&amp;Sair</mnuFileExit>
-        <mnuAction>Acçã&amp;o</mnuAction>
+        <mnuAction>Açã&amp;o</mnuAction>
         <mnuActionUninstall>&amp;Desinstalar...</mnuActionUninstall>
         <mnuActionModify>&amp;Modificar...</mnuActionModify>
-        <mnuActionDelete>&amp;Remoção Forçada</mnuActionDelete>
-        <mnuActionDeleteBatch>Remoção &amp;Forçada em lote</mnuActionDeleteBatch>
+        <mnuActionDelete>Remoção &amp;forçada</mnuActionDelete>
+        <mnuActionDeleteBatch>Remoção &amp;forçada em lote</mnuActionDeleteBatch>
         <mnuActionRemoveEntry>Remover &amp;entrada</mnuActionRemoveEntry>
-        <mnuActionRemoveEntryBatch>Remover entradas em &amp;lote</mnuActionRemoveEntryBatch>
+        <mnuActionRemoveEntryBatch>Remover entradas &amp;em lote</mnuActionRemoveEntryBatch>
         <mnuTracedData>Dados Rastreados</mnuTracedData>
         <mnuTracedDataAsXML>Exibir como XML...</mnuTracedDataAsXML>
         <mnuTracedDataUndoTracing>Desfazer Rastreamento</mnuTracedDataUndoTracing>
         <mnuTracedDataAppend>Anexar dados rastreados (Instalar e Rastrear)...</mnuTracedDataAppend>
-        <mnuActionJumpToRegistry>E&amp;ntrada no Registo</mnuActionJumpToRegistry>
-        <mnuActionJumpToProgramFolder>&amp;Pasta de Instalação</mnuActionJumpToProgramFolder>
-        <mnuActionJumpToWebSite>Pá&amp;gina web do programa</mnuActionJumpToWebSite>
-        <mnuActionOpenWindowsStore>Open in Microsoft Store</mnuActionOpenWindowsStore>
+        <mnuActionJumpToRegistry>Entrada no &amp;registo</mnuActionJumpToRegistry>
+        <mnuActionJumpToProgramFolder>Pasta de &amp;instalação</mnuActionJumpToProgramFolder>
+        <mnuActionJumpToWebSite>Website do &amp;programa</mnuActionJumpToWebSite>
+        <mnuActionOpenWindowsStore>Abrir na Microsoft Store</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>procurar Localização...</mnuActionBrowseLocation>
         <mnuActionBrowseSource>Procurar Fonte...</mnuActionBrowseSource>
         <mnuActionGoogleFor>Pesquisar no Google</mnuActionGoogleFor>
@@ -44,7 +44,7 @@
         <mnuToolsOptions>&amp;Preferências...</mnuToolsOptions>
         <mnuHelp>&amp;Ajuda</mnuHelp>
         <mnuHelpOnline>&amp;Conteúdo...</mnuHelpOnline>
-        <mnuHelpHomePage>Página</mnuHelpHomePage>
+        <mnuHelpHomePage>&amp;Página web</mnuHelpHomePage>
         <mnuHelpSupport>Assistência</mnuHelpSupport>
         <mnuHelpBuyNow>C&amp;omprar...</mnuHelpBuyNow>
         <mnuHelpEnterKey>Co&amp;locar a Chave...</mnuHelpEnterKey>
@@ -52,7 +52,7 @@
         <mnuHelpAbout>&amp;Acerca...</mnuHelpAbout>
     </MainMenu>
     <ListCtrl>
-        <columnProgramName>Nome do Programa</columnProgramName>
+        <columnProgramName>Nome do programa</columnProgramName>
         <columnSize>Tamanho</columnSize>
         <columnInstallationDate>Instalado em</columnInstallationDate>
         <columnTraced>Rastreado</columnTraced>
@@ -94,7 +94,7 @@
         <btnSystemToolTip>Componentes do Sistema e Actualizações</btnSystemToolTip>
         <btnHidden>Oculto</btnHidden>
         <btnHiddenToolTip>Componentes Ocultos</btnHiddenToolTip>
-        <btnStoreApps>Microsoft Store Apps</btnStoreApps>
+        <btnStoreApps>Aplicações da Microsoft Store</btnStoreApps>
         <btnStoreAppsToolTip>Apps installed from Microsoft Store</btnStoreAppsToolTip>
         <btnRecentlyInstalled>Recentemente Instalados (%u)</btnRecentlyInstalled>
         <btnRecentlyInstalledTooltip>Itens Recentemente Instalados/Actualizados</btnRecentlyInstalledTooltip>
@@ -208,13 +208,14 @@
         <statusUninstallInfo>Uninstall Wizard first launches the associated default uninstall program and cleans up leftovers afterwards.</statusUninstallInfo>
         <statusUninstallInfoBatch>Uninstall Wizard first launches the associated default uninstall program for each of the app. Then it displays the list of all leftovers to clean up. </statusUninstallInfoBatch>
         <statusPerformingUninstall>Performing standard uninstall using built-in uninstaller, which may require user interaction.</statusPerformingUninstall>
-        <statusScanning>A procurar arquivos, pastas e itens de registo órfãos...</statusScanning>
+        <statusScanning>A procurar ficheiros, pastas e itens de registo órfãos...</statusScanning>
         <statusScanningTraced>A gerar lista de sobras dos itens rastreados. Aguarde...</statusScanningTraced>
         <statusForceRemoval>Forçar Remoção de '%s'</statusForceRemoval>
         <statusLeftOverTracesFound>Alguns itens órfãos encontrados!</statusLeftOverTracesFound>
         <statusNothingFound>Itens órfãos não encontrados.</statusNothingFound>
         <statusAllTracesRemoved>Todos os traços removidos</statusAllTracesRemoved>
         <statusDeletingProgramTraces>A eliminar traços de programas...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>A parar a eliminação...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool detectou que os seguintes traços de programas ainda estão no seu computador. Por favor reveja-os cuidadosamente e quando estiver pronto para remover os itens seleccionados, clique em 'Encerrar'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s foi removido com sucesso.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Todas as sobras seleccionados foram removidas com sucesso.</staticScanStatusRemovedBatch>
@@ -223,7 +224,7 @@
         <staticHyperlinkRemovalLogTooltip>Guardar registo detalhado da desinstalação num ficheiro</staticHyperlinkRemovalLogTooltip>
         <staticHyperlinkExport>Exportar para XML</staticHyperlinkExport>
         <staticHyperlinkExportTooltip>Exportar resultados da pesquisa para um ficheiro XML</staticHyperlinkExportTooltip>
-        <treeItemFileSystem>Sistema de Arquivos (%d itens)</treeItemFileSystem>
+        <treeItemFileSystem>Sistema de ficheiros (%d itens)</treeItemFileSystem>
         <treeItemRegistry>Registo (%d itens)</treeItemRegistry>
         <treeItemPopopMenuBrowse>Procurar...</treeItemPopopMenuBrowse>
         <staticOverallInfo>%d arquivos (%s) e %d itens de registo ainda estão no seu computador</staticOverallInfo>
@@ -364,10 +365,10 @@
     </EnterKeyDlg>
     <Messages>
         <!-- messages related to Uninstaller -->
-        <msgUninstallFailed>Processo de desinstalação falhou. \nGostaria de limpar as entradas desse programa no registo e apagar os seus arquivos?</msgUninstallFailed>
+        <msgUninstallFailed>Falha durante a desinstalação.\nDeseja remover a entrada do registo e limpar os respetivos ficheiros?</msgUninstallFailed>
         <msgForceRemovalTitle>Forçar Remoção de '%s'</msgForceRemovalTitle>
         <msgForceRemovalTitleBatch>Forçar Remoção em Lote</msgForceRemovalTitleBatch>
-        <msgForceRemovalQuestion>Tem certeza de que deseja realizar a remoção forçada deste programa?</msgForceRemovalQuestion>
+        <msgForceRemovalQuestion>Tem a certeza de que deseja remover este programa forçadamente?</msgForceRemovalQuestion>
         <msgForceRemovalQuestionBatch>Tem certeza de que deseja forçar remoção dos seguintes programas?</msgForceRemovalQuestionBatch>
         <msgForceRemovalDescription>Forçar a remoção deste item na lista não irá executar o desinstalador associado. Isto apenas apagará todos os itens do sistema de arquivos e chaves de registo pertencentes a esse programa. Deverá usar essa função apenas em entradas da lista inválidas ou obsoletas.</msgForceRemovalDescription>
         <msgForceRemovalDescriptionTraced>Forçar Remoção de um programa rastreado realizará uma remoção ultra-rápida e completa sem executar o desinstalador associado. Isso irá apagar todo o sistema de arquivos e itens de registo rastreados durante a instalação.</msgForceRemovalDescriptionTraced>
@@ -377,10 +378,11 @@
         <msgLearnMore>Aprender Mais</msgLearnMore>
         <msgForceRemovalCheck>Ok. Entendo as responsabilidades</msgForceRemovalCheck>
         <msgRemoveUninstallTool>Tem certeza que deseja remover Uninstall Tool do seu computador?</msgRemoveUninstallTool>
-        <msgRemoveEntryQuestion>Tem certeza que deseja remover essa entrada?</msgRemoveEntryQuestion>
+        <msgRemoveEntryQuestion>Tem a certeza de que deseja remover esta entrada?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Tem certeza que deseja remover essas entradas?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Os itens órfãos encontrados não serão removidos. Deseja fechar o assistente?</msgCancelWizard>
         <msgRemoveEntryDescription>Esta função só irá remover este item da lista. Nenhuma entrada residual do registo ou arquivo será excluída. Deverá usar essa função apenas em entradas da lista inválidas ou obsoletas.</msgRemoveEntryDescription>
-        <msgRemoveEntryFailed>Não é possível modificar as propriedades dessa entrada. \nProvavelmente não tem permissão para isso.</msgRemoveEntryFailed>
+        <msgRemoveEntryFailed>Falha ao remover a entrada de registo deste item.\nÉ possível que este utilizador não tenha privilégios suficientes.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Deseja forçar o cancelamento da desinstalação desse programa?</msgForceCancelWaiting>
         <msgForceCancelWaitingFooter>Forçar cancelamento deve ser efectuado quando o programa de desinstalação padrão congela ou caso precise de parar todos os processos de desinstalação actualmente em execução. O cancelamento correcto deve ser feito com o desinstalador padrão, porque um cancelamento forçado pode causar efeitos imprevisíveis.</msgForceCancelWaitingFooter>
         <!-- messages related to Install Tracker -->
@@ -460,7 +462,7 @@
         <statusNewVersionAvailable>Nova versão disponível:</statusNewVersionAvailable>
         <popupNewProgramsFound>%d novo(s) programa(s) encontrado(s)!</popupNewProgramsFound>
         <popupNewProgramsFoundDontNotify>Don't notify me next time</popupNewProgramsFoundDontNotify>
-        <WindowsUpdatesText>Actualizações do Windows</WindowsUpdatesText>
+        <WindowsUpdatesText>Atualizações do Windows</WindowsUpdatesText>
         <UninstallToolDescription>Desinstalar Programas Completamente, Gerir Programas de Inicialização</UninstallToolDescription>
     </Misc>
     <ShellExtension>

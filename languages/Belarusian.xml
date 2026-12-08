@@ -18,7 +18,7 @@
         <mnuActionJumpToRegistry>&amp;Запіс у рэестры</mnuActionJumpToRegistry>
         <mnuActionJumpToProgramFolder>&amp;Папка праграмы</mnuActionJumpToProgramFolder>
         <mnuActionJumpToWebSite>&amp;Вэб-сайт праграмы</mnuActionJumpToWebSite>
-        <mnuActionOpenWindowsStore>Адчыніць у Краме Windows</mnuActionOpenWindowsStore>
+        <mnuActionOpenWindowsStore>Адкрыць у Microsoft Store</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>Выбраць размяшчэнне...</mnuActionBrowseLocation>
         <mnuActionBrowseSource>Выбраць крыніцу...</mnuActionBrowseSource>
         <mnuActionGoogleFor>Шукаць у Google</mnuActionGoogleFor>
@@ -94,7 +94,7 @@
         <btnSystemToolTip>Сістэмныя кампаненты і абнаўленні сістэмы</btnSystemToolTip>
         <btnHidden>Утоеныя</btnHidden>
         <btnHiddenToolTip>Утоеныя праграмы</btnHiddenToolTip>
-        <btnStoreApps>Прыкладанні з Крамы Windows</btnStoreApps>
+        <btnStoreApps>Прыкладанні з Microsoft Store</btnStoreApps>
         <btnStoreAppsToolTip>Прыкладанні, усталяваныя з Крамы Windows</btnStoreAppsToolTip>
         <btnRecentlyInstalled>Нядаўна ўсталяваныя (%u)</btnRecentlyInstalled>
         <btnRecentlyInstalledTooltip>Нядаўна ўсталяваныя/абноўленныя эл-ты</btnRecentlyInstalledTooltip>
@@ -108,7 +108,7 @@
         <itemBatchDelete>Групавое прымусовае выдаленне ўсіх слядоў</itemBatchDelete>
         <itemBatchRemoveEntry>Групавое выдаленне запісаў са спіса</itemBatchRemoveEntry>
         <itemBatchLimitationWarning>Выбрана %u элементаў, але ў групавым рэжыме максімальная колькасть элементаў абмежавана %u</itemBatchLimitationWarning>
-        <itemCancelWaiting>Адмена</itemCancelWaiting>
+        <itemCancelWaiting>Адмяніць</itemCancelWaiting>
         <itemSearch>Пошук</itemSearch>
         <itemShortSearchTip>Увядзіце слова для пошуку</itemShortSearchTip>
         <itemVersion>Версія:</itemVersion>
@@ -177,10 +177,10 @@
         <categoryAppList>Спіс праграм</categoryAppList>
         <checkSmallIcons>Дробныя значкі</checkSmallIcons>
         <checkMark32bitApps>Пазначыць 32-бітныя прыкладанні</checkMark32bitApps>
-        <frameColorScheme>Каляровая схема</frameColorScheme>
-        <colorSchemeAuto>Match Windows light/dark mode</colorSchemeAuto>
-        <colorSchemeLight>Light mode (default)</colorSchemeLight>
-        <colorSchemeDark>Dark mode</colorSchemeDark>
+        <frameColorScheme>Колеравая схема</frameColorScheme>
+        <colorSchemeAuto>Згодна з Windows светлая/цёмная тэма</colorSchemeAuto>
+        <colorSchemeLight>Светлая тэма (па змаўчанні)</colorSchemeLight>
+        <colorSchemeDark>Цёмная тэма</colorSchemeDark>
         <!-- Uninstaller -->
         <staticTreeLikeUpdates>Дрэвападобныя абнаўленні ПЗ (падэлементы):</staticTreeLikeUpdates>
         <checkDisplayUpdates>&amp;Адлюстроўваць абнаўленні праграм</checkDisplayUpdates>
@@ -215,6 +215,7 @@
         <statusNothingFound>Ніякіх астаткаў праграмы не засталося</statusNothingFound>
         <statusAllTracesRemoved>Усе рэшкті праграмы выдалены</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Выдаленне элементаў...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Спыненне выдалення...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool выявіла, што наступныя часткі дадзенай праграмы ўсё яшчэ засталіся на вашым кампутары. Уважліва прагледзьце выбраныя элементы перш чым вы іх вырашыце выдаліць, націснуўшы кнопку 'Выдаліць'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s паспяхова выдалена з вашага кампутара</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Усе выбраныя рэшткі паспяхова выдалены.</staticScanStatusRemovedBatch>
@@ -225,11 +226,11 @@
         <staticHyperlinkExportTooltip>Эскпарт рэзультатаў сканавання ў файл XML</staticHyperlinkExportTooltip>
         <treeItemFileSystem>Файлавая сістэма (%d элементаў)</treeItemFileSystem>
         <treeItemRegistry>Рэестр (%d элементаў)</treeItemRegistry>
-        <treeItemPopopMenuBrowse>Прагледзець...</treeItemPopopMenuBrowse>
+        <treeItemPopopMenuBrowse>Праглядзець...</treeItemPopopMenuBrowse>
         <staticOverallInfo>%d файлаў/папак (%s) і %d элементаў рэестру</staticOverallInfo>
         <btnFinish>Выдаліць</btnFinish>
-        <btnCancel>Адмена</btnCancel>
-        <btnClose>Зачыніць</btnClose>
+        <btnCancel>Адмяніць</btnCancel>
+        <btnClose>Закрыць</btnClose>
         <btnUninstall>Дэінсталяваць</btnUninstall>
     </UninstallWizard>
     <DelayedFilesRemovalDialog>
@@ -364,7 +365,7 @@
     </EnterKeyDlg>
     <Messages>
         <!-- messages related to Uninstaller -->
-        <msgUninstallFailed>Дэінсталяцыя не адпрацавала карэктна. \nВы жадаеце выдаліць запіс для гэтай праграмы з рэестру і выдаліць прыналежныя ёй файлы?</msgUninstallFailed>
+        <msgUninstallFailed>Дэінсталяцыя не адпрацавала карэктна. \nВыдаліць запіс для гэтай праграмы з рэестру і прыналежныя ёй файлы?</msgUninstallFailed>
         <msgForceRemovalTitle>Прымусовае выдаленне '%s'</msgForceRemovalTitle>
         <msgForceRemovalTitleBatch>Групавое прымусовае выдаленне</msgForceRemovalTitleBatch>
         <msgForceRemovalQuestion>Сапраўды выканаць прымусовае выдаленне гэтай праграмы?</msgForceRemovalQuestion>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Сапраўды выдаліць Uninstall Tool з кампутара?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Сапраўды выдаліць гэты запіс?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Сапраўды выдаліць гэтыя запісы?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Знойдзеныя астаткі праграмы не будуць выдалены. Зачыніць майстар выдалення?</msgCancelWizard>
         <msgRemoveEntryDescription>Гэтая функцыя выдаліць элемент толькі са спісу. Рэшткі з рэестра і файлавай сістэмы не выдаляюцца. Выкарыстоўвайце гэтую функцыю толькі для састарэлых ці няправільных запісаў.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Не атрымалася выдаліць запіс рэестра для гэтага элемента. \nМагчыма, у вас няма правоў, каб зрабіць гэта.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Сапраўды прымусова адмяніць выдаленне гэтай праграмы?</msgForceCancelWaiting>
@@ -446,7 +448,7 @@
     </HTMLReport>
     <Misc>
         <btnOK>ОК</btnOK>
-        <btnCancel>Адмена</btnCancel>
+        <btnCancel>Адмяніць</btnCancel>
         <btnHelp>Дапамога</btnHelp>
         <btnYes>Так</btnYes>
         <btnNo>Не</btnNo>

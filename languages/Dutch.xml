@@ -215,6 +215,7 @@
         <statusNothingFound>Geen achtergebleven items gevonden.</statusNothingFound>
         <statusAllTracesRemoved>Alle achtergebleven items Verwijderd.</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Programma Resten worden Verwijderd...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Verwijderen wordt gestopt...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool heeft de volgende Programmaresten ontdekt op Uw computer. Bekijk ze nauwkeurig en als U klaar bent verwijder de geselecteerde items door op 'Verwijderen' te klikken.</staticScanStatusFound>
         <staticScanStatusRemoved>%s Succesvol Verwijderd.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Alle geselecteerde Resten zijn met succes verwijderd.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Weet U zeker dat U Uninstall Tool van Uw computer wilt verwijderen?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Bent u er zeker van dat u de vermeldingen wilt verwijderen?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Bent u er zeker van dat u de vermeldingen wilt verwijderen?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>De gevonden achtergebleven items worden niet verwijderd. Wilt u de wizard sluiten?</msgCancelWizard>
         <msgRemoveEntryDescription>Deze functie zal alleen de vermelding uit de lijst verwijderen. Er worden geen wijzigingen aan het register uitgevoerd en geen bestanden gewist. U dient deze funktie alleen te gebruiken bij verouderde of ongeldige vermeldingen.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Verwijderen van de registergegevens mislukt. \nWaarschijnlijk heeft U niet de juiste rechten.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Bent U er zeker van dat U de Deïnstallatie wilt Opheffen van dit Programma?</msgForceCancelWaiting>

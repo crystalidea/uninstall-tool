@@ -215,6 +215,7 @@
         <statusNothingFound>Ni preostalih sledi.</statusNothingFound>
         <statusAllTracesRemoved>Vse sledi so odstranjene</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Brisanje sledi programa...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Zaustavljanje brisanja...</statusStoppingRemoval>
         <staticScanStatusFound>Orodje za odstranitev je zaznalo, da so v vašem računalniku še vedno naslednje sledi programa. Pozorno jih preglejte in, ko boste pripravljeni odstraniti izbrane vnose, kliknite 'Dokončaj'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s je bil uspešno odstranjen.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Vsi izbrani ostanki so bili uspešno odstranjeni.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Ali ste prepričani, da želite odstraniti 'Uninstall Tool' iz vašega računalnika?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Ali ste prepričani, da želite odstraniti ta vnos?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Ali ste prepričani, da želite odstraniti te vnose?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Najdene preostale sledi ne bodo odstranjene. Ali želite zapreti čarovnika?</msgCancelWizard>
         <msgRemoveEntryDescription>Ta funkcija bo samo odstranila vnos s seznama. Noben preostali vnos registra ali datotečnega sistema ne bo izbrisan. Uporabite ga samo za zastarele ali neveljavne vnose na seznamu.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Brisanje registrskega vnosa tega vnosa ni uspelo. \nVerjetno nimate dostopa za to.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Ali ste prepričani, da želite prisilno preklicati odstranitev tega programa?</msgForceCancelWaiting>

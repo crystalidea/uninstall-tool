@@ -215,6 +215,7 @@
         <statusNothingFound>Nu sunt urme gasite.</statusNothingFound>
         <statusAllTracesRemoved>Toate urmele eliminate</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Stergere urme program...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Oprirea stergerii...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool detected that the following program traces still remained on your computer. Please review them carefully and once you are ready to remove selected items, click 'Finish'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s has been successfully removed.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Are you sure you want to remove Uninstall Tool from your computer?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Sunteți sigur că doriți să eliminați această intrare?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Urmele găsite nu vor fi șterse. Doriți să închideți asistentul?</msgCancelWizard>
         <msgRemoveEntryDescription>This function will only remove the item from the list. No leftover registry or file system items will be deleted. You should use this function only on obsolete or invalid list entries.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Stergere esuata de a sterge intrarea de registru.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Are you sure you want to force cancel uninstallation of this program?</msgForceCancelWaiting>

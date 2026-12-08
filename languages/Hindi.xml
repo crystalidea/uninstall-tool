@@ -215,6 +215,7 @@
         <statusNothingFound>बची हुई चीजों के कोई सुराग नहीं मीले।</statusNothingFound>
         <statusAllTracesRemoved>सभी सुराग हटाए गएं</statusAllTracesRemoved>
         <statusDeletingProgramTraces>प्रोग्रा के सुराग मिट रहे हैं...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>मिटाना रोका जा रहा है...</statusStoppingRemoval>
         <staticScanStatusFound>अनइन्स्टाल टूल ने ख़ोजा है, की यहां दिखाए गएं प्रोग्राम के सुराग अभी भी मौजुद है। इन्हें ध्यान से जांचें, तथा इन का निकाल तय होने पर 'निकालें' पर क्लिक करें।</staticScanStatusFound>
         <staticScanStatusRemoved>%s का सफलतापूर्वक निकाल हुआ।</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>बचे हुए सभी सुराग सगलतापूर्वक निकाले गए हैं।</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>क्या आप अनईन्स्टोल टूल को आप के कम्प्यूटर से निकालना चाहते हैं?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>क्या आप इस प्रविष्टि को निकालना चाहते हैं?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>क्या आप इस प्रविष्टिओं को निकालना चाहते हैं?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>जो बची हुई चीजें मिली हैं, वे नहीं हटाई जाएंगी। क्या आप विज़ार्ड बंद करना चाहते हैं?</msgCancelWizard>
         <msgRemoveEntryDescription>इससे सूची में से इस प्रविष्टि का मात्र नाम ही मिटेगा। बची-खूची रजिस्ट्री तथा फाइल सिस्टम चीजें नहीं मिटेगी। इसे मात्र पुरानी तथा अवैध प्रविष्टि के लिए ही प्रयोग किया जाना जाहिए।</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>इस चीज की रजिस्ट्री प्रविष्टि हटाने में असफल। \nकदाचित आपको इस कार्य के लिए उपयुक्त अधिकार नहीं है।</msgRemoveEntryFailed>
         <msgForceCancelWaiting>क्या आप इस प्रोग्राम का अनईन्स्टोल बलपूर्वक रद्द करना चाहते हैं?</msgForceCancelWaiting>

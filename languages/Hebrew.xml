@@ -215,6 +215,7 @@
         <statusNothingFound>לא נמצאו שאריות של עקבות.</statusNothingFound>
         <statusAllTracesRemoved>כל העקבות הוסרו</statusAllTracesRemoved>
         <statusDeletingProgramTraces>מחיקת עקבות תוכנית...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>עצירת המחיקה...</statusStoppingRemoval>
         <staticScanStatusFound>כלי הסרת ההתקנה איתר עקבות תוכנית אשר נותרו במחשבך. אנא בדוק אותם בזהירות וכשתהיה מוכן להסירן, לחץ על 'סיים'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s הוסרו בהצלחה</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>כל השאריות שנבחרו הוסרו בהצלחה.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>האם אתה בטוח שברצונך להסיר את כלי הסרת ההתקנה ממחשבך?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>האם אתה בטוח שברצונך להסיר רשומה זו?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>האם אתה בטוח שברצונך להסיר ערכים אלו?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>השאריות שנמצאו לא יוסרו. האם אתה רוצה לסגור את האשף?</msgCancelWizard>
         <msgRemoveEntryDescription>פעולה זו רק תסיר את הפריט מהרשימה. לא ימחקו כל שאריות קבצי מערכת או פריטי רישום. עליך להשתמש בפעולה זו רק על ערכי רשימה חסרי תוקף ומיושנים בלבד.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>מחיקת ערך הרישום של פריט זה ניכשלה. \nבטח אין לך גישה לבצע זאת.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>האם אתה בטוח שברצונך לבטל בכוח את הסרת ההתקנה של תוכנית זו?</msgForceCancelWaiting>

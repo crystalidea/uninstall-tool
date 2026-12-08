@@ -215,6 +215,7 @@
         <statusNothingFound>Nie znaleziono żadnych pozostałości.</statusNothingFound>
         <statusAllTracesRemoved>Usunięto wszystkie pozostałości</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Usuwanie pozostałości po programie...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Zatrzymywanie usuwania...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool wykrył następujące elementy które jeszcze pozostały po odinstalowanym programie na Twoim komputerze. Proszę obejrzeć je uważnie i jeśli jesteś gotowy do usunięcia wybranych elementów, kliknij 'Zakończ'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s został pomyślnie usunięty.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Wszystkie zaznaczone pozostałości zostały usunięte.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Czy na pewno chcesz usunąć Uninstall Tool z systemu?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Czy na pewno chcesz usunąć ten element?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Czy na pewno chcesz usunąć te wpisy?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Znalezione pozostałości nie zostaną usunięte. Czy chcesz zamknąć kreatora?</msgCancelWizard>
         <msgRemoveEntryDescription>Ta funkcja usunie jedynie ten element z listy. Nie zostaną dokonane żadne zmiany w rejestrze i nie zostaną usunięte żadne pliki systemowe. Z tej funkcji powinno się korzystać jedynie przy przestarzałych lub błędnych wpisach na liście.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nie powiodło się usunięcie wpisu w rejestrze dotyczącego tego elementu. \nPrawdopodobnie nie masz uprawnień administratora do wykonania tego zadania.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Czy na pewno chcesz wymusić anulowanie deinstalacji tego programu?</msgForceCancelWaiting>

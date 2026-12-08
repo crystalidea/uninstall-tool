@@ -215,6 +215,7 @@
         <statusNothingFound>Neboli nájdené pozostatky programu.</statusNothingFound>
         <statusAllTracesRemoved>Všetky pozostatky programu boli odstránené</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Odstraňovanie pozostatkov programu…</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Zastavovanie odstraňovania…</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool našiel nasledovné pozostatky programu vo Vašom počítači. Pozorne si ich prezrite, a keď sa rozhodnete ich odstrániť, kliknite na "Dokončiť".</staticScanStatusFound>
         <staticScanStatusRemoved>%s bol úspešne odstránený.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Všetky vybrané pozostatky boli úspešne odstránené.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Ste si istý, že chcete odstrániť Uninstall Tool z Vašeho počítača?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Ste si istý, že chcete odstrániť tento záznam?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Ste si istý, že chcete odstrániť tieto záznamy?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Nájdené pozostatky programu nebudú odstránené. Chcete zavrieť sprievodcu?</msgCancelWizard>
         <msgRemoveEntryDescription>Táto funkcia odstráni položku zo zoznamu. Žiadne pozostatky v registroch alebo v súborovom systéme nebudú odstránené. Túto funkciu by ste mali použiť iba pre zastarané alebo neplatné položky.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nepodarilo sa odstrániť položku registra pre zvolenú položku. \nPravdepodobne nemáte povolený prístup na jej odstránenie.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Ste si istý, že chcete násilne ukončiť odinštaláciu tohoto programu?</msgForceCancelWaiting>

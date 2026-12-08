@@ -215,6 +215,7 @@
         <statusNothingFound>Остаци нису пронађени.</statusNothingFound>
         <statusAllTracesRemoved>Сви трагови су уклоњени</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Брисање трагова програма...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Заустављање брисања...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool је пронашао остатке програма на вашем рачунару. Пажљиво их прегледајте и, када будете спремни да их уклоните, кликните на 'Заврши'.</staticScanStatusFound>
         <staticScanStatusRemoved>Програм %s је успешно уклоњен.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Да ли заиста желите да уклоните Uninstall Tool са рачунара?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Да ли заиста желите да уклоните овај унос?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Пронађени остаци неће бити уклоњени. Да ли желите да затворите чаробњака?</msgCancelWizard>
         <msgRemoveEntryDescription>Програм ће бити уклоњен са списка. Преостали подаци из регистра или система датотека неће бити избрисани. Ову могућност треба да користите само за застареле или нетачне уносе на списку.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Није успело брисање регистарског уноса ове ставке. \nВероватно јој немате приступ.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Да ли заиста желите да прекинете деинсталацију програма?</msgForceCancelWaiting>

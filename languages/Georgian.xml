@@ -215,6 +215,7 @@
         <statusNothingFound>ნარჩენი ელემენტები არ მოიძებნა.</statusNothingFound>
         <statusAllTracesRemoved>მოცილებულია ყველა ნარჩენი ელემენტი</statusAllTracesRemoved>
         <statusDeletingProgramTraces>მიმდინარეობს პროგრამის ნარჩენების წაშლა...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>მიმდინარეობს წაშლის შეჩერება...</statusStoppingRemoval>
         <staticScanStatusFound>კომპიუტერში აღმოჩენილია პროგრამის ნარჩენი ფაილები. მონიშნეთ ელემენტები, რომელთა წაშლაც გსურთ და დააჭირეთ ღილაკს 'დასრულება'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s-(ი) წაიშალა.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>ნამდვილად გინდათ Uninstall Tool-ის დეინსტალაცია?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>ნამდვილად გინდათ ამ ჩანაწერის მოცილება?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>ნამდვილად გინდათ ამ ჩანაწერების მოცილება?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>ნაპოვნი ნარჩენი ელემენტები არ წაიშლება. გსურთ ფანჯრის დახურვა?</msgCancelWizard>
         <msgRemoveEntryDescription>ამ ფუნქციის გამოყენებით უსარგებლო რეესტრის ჩანაწერები და ნარჩენი ფაილები არ წაიშლება. წაიშლება მხოლოდ ჩანაწერი ამ სიიდან. ამ ფუნქციის გამოყენება სასურველია მხოლოდ იმ შემთხვევაში, თუ ჩანაწერი დაზიანებულია ან ძველია.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>ამ ელემენტის რეესტრის ჩანაწერის წაშლა ვერ ხერხდება. \nშესაძლოა არ გაქვთ მასთან წვდომის უფლება.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>ნამდვილად გინდათ პროგრამის დეინსტალაციის შეწყვეტა?</msgForceCancelWaiting>

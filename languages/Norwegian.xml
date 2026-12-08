@@ -215,6 +215,7 @@
         <statusNothingFound>Ingen ugyldige spor funnet.</statusNothingFound>
         <statusAllTracesRemoved>Alle spor fjernet</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Sletter spor etter program...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Stopper slettingen...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool har funnet at følgende programspor fortsatt finnes på pc-en. Vennligst sjekk disse nøye og når du er klar til å fjerne disse, klikk ”Ferdig”.</staticScanStatusFound>
         <staticScanStatusRemoved>%s er fjernet.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Er du sicker på at du vil fjerne Uninstall Tool fra datamaskinen?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Er du sikker på at du vil fjerne denne oppføringen?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Sporene som ble funnet, blir ikke fjernet. Vil du lukke veiviseren?</msgCancelWizard>
         <msgRemoveEntryDescription>Denne funksjonen vil kun fjerne denne enheten fra listen. Ingen gjenværende register eller filsystem enheter vil bli slettet. Du bør kun bruke denne funksjonen på gamle eller ugyldige oppføringer.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Kunne ikke slette registeroppføringen for denne enheten. \nDu har kanskje ikke tilgang til den.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Are you sure you want to force cancel uninstallation of this program?</msgForceCancelWaiting>

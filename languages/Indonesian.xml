@@ -215,6 +215,7 @@
         <statusNothingFound>Tidak ditemukan sisa jejak program.</statusNothingFound>
         <statusAllTracesRemoved>Semua jejak telah terhapus</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Menghapus jejak program...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Menghentikan penghapusan...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool mendeteksi jejak program berikut yang masih berada pada komputer Anda. Silahkan perhatikan dengan seksama dan setelah Anda siap untuk menghapus item terpilih, klik 'Selesai'.</staticScanStatusFound>
         <staticScanStatusRemoved>%s telah berhasil dihapus dengan sukses.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Semua sisa berkas terpilih telah berhasil dihapus dengan sukses.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Apakah Anda ingin menghapus Uninstall Tool dari komputer anda?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Apakah Anda yakin ingin menghapus entri ini?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Apakah Anda yakin ingin menghapus entri ini?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Sisa jejak yang ditemukan tidak akan dihapus. Apakah Anda ingin menutup wizard ini?</msgCancelWizard>
         <msgRemoveEntryDescription>Fungsi ini hanya akan menghapus item dari daftar saja. Tidak ada sisa item registri atau berkas sistem akan dihapus. Gunakan fungsi ini hanya untuk entri lama atau daftar entri tidak benar.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Gagal menghapus entri registri dari item ini. \nKemungkinan Anda tidak memiliki hak akses untuk melakukanya.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Apakah Anda yakin ingin memaksa membatalkan penghapusan program ini?</msgForceCancelWaiting>

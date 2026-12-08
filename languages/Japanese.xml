@@ -8,9 +8,9 @@
         <mnuActionUninstall>アンインストール(&amp;U)...</mnuActionUninstall>
         <mnuActionModify>変更(&amp;M)...</mnuActionModify>
         <mnuActionDelete>強制削除(&amp;F)</mnuActionDelete>
-        <mnuActionDeleteBatch>Batch &amp;Force Removal</mnuActionDeleteBatch>
+        <mnuActionDeleteBatch>一括強制削除(&amp;F)</mnuActionDeleteBatch>
         <mnuActionRemoveEntry>エントリの削除(&amp;E)</mnuActionRemoveEntry>
-        <mnuActionRemoveEntryBatch>Batch Remove &amp;Entries</mnuActionRemoveEntryBatch>
+        <mnuActionRemoveEntryBatch>エントリの一括削除(&amp;E)</mnuActionRemoveEntryBatch>
         <mnuTracedData>トレース データ</mnuTracedData>
         <mnuTracedDataAsXML>XML として表示...</mnuTracedDataAsXML>
         <mnuTracedDataUndoTracing>トレースを元に戻す</mnuTracedDataUndoTracing>
@@ -18,7 +18,7 @@
         <mnuActionJumpToRegistry>レジストリ エントリ(&amp;R)</mnuActionJumpToRegistry>
         <mnuActionJumpToProgramFolder>インストール フォルダー(&amp;I)</mnuActionJumpToProgramFolder>
         <mnuActionJumpToWebSite>プログラムの Web サイト(&amp;P)</mnuActionJumpToWebSite>
-        <mnuActionOpenWindowsStore>Open in Microsoft Store</mnuActionOpenWindowsStore>
+        <mnuActionOpenWindowsStore>Microsoft Store で開く</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>場所の参照...</mnuActionBrowseLocation>
         <mnuActionBrowseSource>ソースの参照...</mnuActionBrowseSource>
         <mnuActionGoogleFor>ググる</mnuActionGoogleFor>
@@ -57,7 +57,7 @@
         <columnInstallationDate>インストール日</columnInstallationDate>
         <columnTraced>トレース</columnTraced>
         <staticNoItemsMatchingFilterTip>検索フィルターを&lt;a&gt;リセット&lt;/a&gt;する (Esc キー) か他のカテゴリを参照します</staticNoItemsMatchingFilterTip>
-        <staticLoading>Loading, please wait...</staticLoading>
+        <staticLoading>読み込んでいます。しばらくお待ちください...</staticLoading>
         <!-- Start up pane -->
         <columnStatus>状態</columnStatus>
         <columnSource>ソース</columnSource>
@@ -73,7 +73,7 @@
         <staticNoProgramsInCategory>There're no programs in '%s' category</staticNoProgramsInCategory>
         <staticNoStartupItems>Windows の起動時に自動的に実行されるプログラムはありません</staticNoStartupItems>
         <staticNoStartupItemsTip>手動で&lt;a&gt;新しいプログラムを追加する&lt;/a&gt;ことができます</staticNoStartupItemsTip>
-        <mark32bitItem>(32-bit)</mark32bitItem>
+        <mark32bitItem>(32 ビット)</mark32bitItem>
     </ListCtrl>
     <ToolBar>
         <btnUninstaller>アンインストーラー</btnUninstaller>
@@ -94,7 +94,7 @@
         <btnSystemToolTip>システムのコンポーネントと更新</btnSystemToolTip>
         <btnHidden>隠しコンポーネント</btnHidden>
         <btnHiddenToolTip>隠しコンポーネント</btnHiddenToolTip>
-        <btnStoreApps>Microsoft Store Apps</btnStoreApps>
+        <btnStoreApps>Microsoft Store アプリ</btnStoreApps>
         <btnStoreAppsToolTip>Apps installed from Microsoft Store</btnStoreAppsToolTip>
         <btnRecentlyInstalled>最近のインストール (%u)</btnRecentlyInstalled>
         <btnRecentlyInstalledTooltip>最近インストール/更新されたアイテム</btnRecentlyInstalledTooltip>
@@ -178,9 +178,9 @@
         <checkSmallIcons>小さいアイコン</checkSmallIcons>
         <checkMark32bitApps>Mark 32-bit apps</checkMark32bitApps>
         <frameColorScheme>配色</frameColorScheme>
-        <colorSchemeAuto>Match Windows light/dark mode</colorSchemeAuto>
-        <colorSchemeLight>Light mode (default)</colorSchemeLight>
-        <colorSchemeDark>Dark mode</colorSchemeDark>
+        <colorSchemeAuto>Windows のライト/ダーク モードに合わせる</colorSchemeAuto>
+        <colorSchemeLight>ライト モード (既定)</colorSchemeLight>
+        <colorSchemeDark>ダーク モード</colorSchemeDark>
         <!-- Uninstaller -->
         <staticTreeLikeUpdates>Tree-like software updates (sub-items):</staticTreeLikeUpdates>
         <checkDisplayUpdates>ソフトウェアの更新を表示する(&amp;D)</checkDisplayUpdates>
@@ -215,6 +215,7 @@
         <statusNothingFound>残されたトレースが見つかりませんでした。</statusNothingFound>
         <statusAllTracesRemoved>すべてのトレースが削除されました</statusAllTracesRemoved>
         <statusDeletingProgramTraces>プログラムのトレースを削除しています...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>削除を停止しています...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool は以下のプログラムのトレースがコンピューターに残されていることを検出しました。慎重に確認して選択されたアイテムを削除する準備ができたら、'完了' をクリックしてください。</staticScanStatusFound>
         <staticScanStatusRemoved>%s は正常に削除されました。</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>コンピューターから Uninstall Tool を削除してもよろしいですか?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>このエントリを削除してもよろしいですか?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>残されたトレースは削除されません。ウィザードを閉じてもよろしいですか?</msgCancelWizard>
         <msgRemoveEntryDescription>この機能は一覧からアイテムを削除するだけです。残されたレジストリやファイル システムは削除されません。この機能は古いまたは不正な一覧のエントリにのみ試用してください。</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>このアイテムのレジストリ エントリの削除に失敗しました。\nおそらくアクセス権限がありません。</msgRemoveEntryFailed>
         <msgForceCancelWaiting>このプログラムのアンインストールを強制的に取り消してもよろしいですか?</msgForceCancelWaiting>

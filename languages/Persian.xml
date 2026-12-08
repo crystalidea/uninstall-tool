@@ -215,6 +215,7 @@
         <statusNothingFound>رد باقیمانده یافت نشد.</statusNothingFound>
         <statusAllTracesRemoved>همه ردها پاک شد</statusAllTracesRemoved>
         <statusDeletingProgramTraces>حذف ردهای برنامه...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>توقف حذف...</statusStoppingRemoval>
         <staticScanStatusFound>برنامه تشخیص داده ردهای برنامه زیر در رایانه باقیمانده است.لطفا آن را بادقت بازبینی کنید و وقتیکه آماده بودید موارد انتخاب شده حذف شود،روی پایان کلیک کنید.</staticScanStatusFound>
         <staticScanStatusRemoved>%s با موفقیت حذف شد.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>همه بقایای انتخاب شده با موفقیت حذف شد</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>آیا میخواهید برنامه را از رایانه حذف کنید؟</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>آیا میخواهید این ورودی را حذف کنید؟</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>آیا میخواهید این ورودی ها را حذف کنید؟</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>ردهای باقیمانده یافت شده حذف نخواهد شد. آیا میخواهید پنجره را ببندید؟</msgCancelWizard>
         <msgRemoveEntryDescription>این تابع فقط مورد را از لیست حذف میکند.باقیمانده فایل یا ریجیستری حذف نخواهد شد.از این تابع فقط برای ورودی لیست نامعتبر یا غیر حقیقی استفاده کنید</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>موفق به حذف ورودی ریجیستری این مورد نشد \nاحتمالا شما اجازه دسترسی به آن را ندارید</msgRemoveEntryFailed>
         <msgForceCancelWaiting>آیا میخواهید حذف این برنامه را به اجبار لغو کنید؟</msgForceCancelWaiting>

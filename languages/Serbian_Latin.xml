@@ -215,6 +215,7 @@
         <statusNothingFound>Ostaci nisu pronađeni.</statusNothingFound>
         <statusAllTracesRemoved>Svi tragovi su uklonjeni</statusAllTracesRemoved>
         <statusDeletingProgramTraces>Brisanje tragova programa...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>Zaustavljanje brisanja...</statusStoppingRemoval>
         <staticScanStatusFound>Uninstall Tool je pronašao ostatke programa na vašem računaru. Pažljivo ih pregledajte i, kada budete spremni da ih uklonite, kliknite na 'Završi'.</staticScanStatusFound>
         <staticScanStatusRemoved>Program %s je uspešno uklonjen.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>All selected leftovers have been successfully removed.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Da li zaista želite da uklonite Uninstall Tool sa računara?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Da li zaista želite da uklonite ovaj unos?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Are you sure you want to remove these entries?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>Pronađeni ostaci neće biti uklonjeni. Da li želite da zatvorite čarobnjaka?</msgCancelWizard>
         <msgRemoveEntryDescription>Program će biti uklonjen sa spiska. Preostali podaci iz registra ili sistema datoteka neće biti izbrisani. Ovu mogućnost treba da koristite samo za zastarele ili netačne unose na spisku.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nije uspelo brisanje registarskog unosa ove stavke. \nVerovatno joj nemate pristup.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Da li zaista želite da prekinete deinstalaciju programa?</msgForceCancelWaiting>

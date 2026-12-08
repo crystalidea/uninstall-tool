@@ -215,6 +215,7 @@
         <statusNothingFound>Nem maradt szükségtelen összetevő a rendszerben.</statusNothingFound>
         <statusAllTracesRemoved>Minden összetevő törölve lett</statusAllTracesRemoved>
         <statusDeletingProgramTraces>A programösszetevők törlése...</statusDeletingProgramTraces>
+        <statusStoppingRemoval>A törlés leállítása...</statusStoppingRemoval>
         <staticScanStatusFound>Az Uninstall Tool észlelte, hogy a következő programösszetevők a számítógépen maradtak. Kérjük, vizsgálja át át figyelmesen azokat, majd a kijelölt elemek törléséhez, kattintson a 'Befejezés' gombra.</staticScanStatusFound>
         <staticScanStatusRemoved>A(z) %s sikeresen el lett távolítva.</staticScanStatusRemoved>
         <staticScanStatusRemovedBatch>Az összes kiválasztott szükségtelen fájl el lett távolítva.</staticScanStatusRemovedBatch>
@@ -379,6 +380,7 @@
         <msgRemoveUninstallTool>Valóban eltávolítja az Uninstall Tool programot a számítógépről?</msgRemoveUninstallTool>
         <msgRemoveEntryQuestion>Valóban törli ezt a bejegyzést?</msgRemoveEntryQuestion>
         <msgRemoveEntryQuestionBatch>Valóban eltávolítja ezeket a bejegyzéseket?</msgRemoveEntryQuestionBatch>
+        <msgCancelWizard>A megtalált szükségtelen összetevők a rendszerben maradnak. Bezárja a varázslót?</msgCancelWizard>
         <msgRemoveEntryDescription>Ez a funkció csak az elemet fogja eltávolítani a listáról. A hátramaradó rendszerleíró vagy fájlrendszer elemek nem lesznek törölve. Csak az elárvult vagy érvénytelen listabejegyzések eltávolítására használja ezt a funkciót.</msgRemoveEntryDescription>
         <msgRemoveEntryFailed>Nem sikerült törölni az elem rendszerleíró bejegyzését. \nValószínűleg nincs megfelelő jogosultsága a művelet végrehajtásához.</msgRemoveEntryFailed>
         <msgForceCancelWaiting>Valóban megszakítja a jelenlegi program kényszerített eltávolítását?</msgForceCancelWaiting>
