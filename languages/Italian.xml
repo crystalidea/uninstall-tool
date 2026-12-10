@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageStrings version="3.8.2" LangID="1040,2064" Author="Rinaldo M. aka Whiteshark (dad428@hotmail.com)">
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageStrings version="3.8.2" LangID="1040,2064" Author="Rinaldo M. aka Whiteshark and RB">
     <MainMenu>
         <mnuFile>&amp;File</mnuFile>
         <mnuFileExport>Esporta elenco programmi in &amp;HTML...</mnuFileExport>
@@ -51,6 +51,7 @@
         <mnuHelpCheckForUpdates>&amp;Cerca aggiornamenti...</mnuHelpCheckForUpdates>
         <mnuHelpAbout>I&amp;nfo programma...</mnuHelpAbout>
     </MainMenu>
+
     <ListCtrl>
         <columnProgramName>Nome programma</columnProgramName>
         <columnSize>Dimensioni</columnSize>
@@ -75,6 +76,7 @@
         <staticNoStartupItemsTip>È possibile &lt;a&gt;aggiungere manualmente un nuovo programma&lt;/a&gt;</staticNoStartupItemsTip>
         <mark32bitItem>(32-bit)</mark32bitItem>
     </ListCtrl>
+
     <ToolBar>
         <btnUninstaller>Disinstallazione</btnUninstaller>
         <btnUninstallerToolTip>Disinstalla programmi esistenti o installa e traccia l'installazione di nuovo software</btnUninstallerToolTip>
@@ -87,6 +89,7 @@
         <btnHelp>Aiuto</btnHelp>
         <btnHelpToolTip>Guida in linea programma</btnHelpToolTip>
     </ToolBar>
+
     <SecondaryToolbar>
         <btnApps>Applicazioni</btnApps>
         <btnAppsToolTip>Applicazioni</btnAppsToolTip>
@@ -101,6 +104,7 @@
         <btnInstallAndTrace>Installazione tracciata</btnInstallAndTrace>
         <btnInstallAndTraceTooltip>Installa un nuovo programma tracciando tutte le modifiche apportate al file system ed al registro</btnInstallAndTraceTooltip>
     </SecondaryToolbar>
+
     <ExplorerBar>
         <itemUninstallIt>Disinstalla</itemUninstallIt>
         <itemModifyIt>Modifica</itemModifyIt>
@@ -150,6 +154,7 @@
         <itemSourceWindowsTask>Attività Windows pianificate all'accesso</itemSourceWindowsTask>
         <itemSourceWindowStoreTask>Attività avvio App Microsoft Store</itemSourceWindowStoreTask>
     </ExplorerBar>
+
     <DlgAddNewStartupProgram>
         <DlgAddNewStartupProgramCaption>Aggiungi nuovo programma all'avvio</DlgAddNewStartupProgramCaption>
         <labelStartupType>Tipo di avvio:</labelStartupType>
@@ -159,6 +164,7 @@
         <filterAllFiles>Tutti i file</filterAllFiles>
         <checkHighestPriviledges>Avvia attività con il massimo privilegio</checkHighestPriviledges>
     </DlgAddNewStartupProgram>
+
     <DlgPreferences>
         <DlgPreferencesCaption>Impostazioni</DlgPreferencesCaption>
         <!-- general -->
@@ -199,7 +205,8 @@
         <comboItemWizardOption2>Avvia automaticamente</comboItemWizardOption2>
         <comboItemWizardOption3>Disattiva</comboItemWizardOption3>
     </DlgPreferences>
-    <UninstallWizard>
+
+  <UninstallWizard>
         <UninstallWizardLocalizedName>Procedura guidata disinstallazione</UninstallWizardLocalizedName>
         <UninstallWizardCaption>Procedura guidata disinstallazione™ - Rimozione tracce di %s</UninstallWizardCaption>
         <captionQuestionUninstall>Vuoi disinstallare '%s'?</captionQuestionUninstall>
@@ -233,17 +240,20 @@
         <btnClose>Chiudi</btnClose>
         <btnUninstall>Disinstalla</btnUninstall>
     </UninstallWizard>
+
     <DelayedFilesRemovalDialog>
         <Title>Alcuni file non sono stati eliminati</Title>
         <Instruction1>I seguenti file non sono stati eliminati perché usati dal sistema:</Instruction1>
         <Instruction2>Questi file verranno automaticamente rimossi al prossimo avvio del sistema.</Instruction2>
         <btnReboot>Riavvia</btnReboot>
     </DelayedFilesRemovalDialog>
+
     <RunningProcessesDialog>
         <Title>Vuoi chiudere forzatamente i processi in funzione?</Title>
         <Instruction1>Sono stati rilevati i seguenti processi:</Instruction1>
         <Instruction2>Ti consigliamo di terminarli manualmente prima della rimozione, anche se la procedura guidata disinstallazione può terminarli forzatamente.</Instruction2>
     </RunningProcessesDialog>
+
     <InstallTracker>
         <InstallTrackerLocalizedName>Tracciamento installazione</InstallTrackerLocalizedName>
         <Title>Installazione tracciata di un programma</Title>
@@ -308,30 +318,36 @@
         <logMSIServiceError2>Errore: impossibile avviare il servizio MSI</logMSIServiceError2>
         <logMSIServiceError3>Errore: impossibile verificare lo stato del servizio MSI</logMSIServiceError3>
     </InstallTracker>
+
     <InstallTrackerCustomEntryDialog>
         <Title>Non sono state rilevate nuove voci di installazione durante il tracciamento.\nGeneralmente significa che il programma non è stato correttamente installato, ma se sei sicuro che l'installazione sia andata a buon fine potresti creare un nuovo programma personalizzato nell'elenco delle applicazioni.\nTutte le tracce attualmente rilevate verranno associate ad esso.</Title>
         <staticName>Nome:</staticName>
         <checkCreateCustomEntry>Crea un elemento personalizzato nell'elenco</checkCreateCustomEntry>
     </InstallTrackerCustomEntryDialog>
+
     <InstallTrackerMultipleEntries>
         <Caption>Rilevate voci di installazione multiple</Caption>
         <Title>Sono state rilevate voci di installazione multiple nel registro di Windows dopo l'installazione. Seleziona l'elemento principale da visualizzare nell'elenco delle applicazioni con un'icona speciale nella colonna 'Tracciato'.\nConsidera che rimuovendo i dati tracciati dell'elemento principale, Uninstall Tool rimuoverà anche i dati tracciati di tutti gli elementi che ne dipendono.</Title>
         <btnSelect>Seleziona</btnSelect>
     </InstallTrackerMultipleEntries>
+
     <TracedXMLDialog>
         <TracedXMLDialogCaption>%s dati tracciati</TracedXMLDialogCaption>
     </TracedXMLDialog>
+
     <DependentItemsDialog>
         <Title>Disinstalla '%s'</Title>
         <Instruction>Vuoi rimuovere anche gli elementi che ne dipendono?</Instruction>
         <Footer>Hai installato '%s' con il tracciamento di Install Tracker attivato e gli elementi soprastanti sono stati installati anch'essi.\nSignifica che usando la procedura guidata disinstallazione ogni componente dipendente tracciato verrà anch'esso rimosso. Selezionando la rimozione del solo elemento attuale, i dati del tracciamento verranno ignorati e la procedura guidata disinstallazione effettuerà la scansione per la ricerca di rimanenze relative a questo programma.</Footer>
         <btnOnlyCurrent>Solo %s</btnOnlyCurrent>
     </DependentItemsDialog>
+
     <RelatedItemsDialog>
         <Title>Disinstalla '%s'</Title>
         <Instruction>Le seguenti applicazioni sono relative il che significa disinstallandole rimuoverai tutte le altre.\nVuoi rimuovere tutte queste applicazioni?</Instruction>
         <btnUninstallAll>Disinstalla tutte</btnUninstallAll>
     </RelatedItemsDialog>
+
     <UninstallWizardConfirmation>
         <staticConfirm>Il disinstallatore incorporato ha completato il suo lavoro. Vuoi eseguire una scansione approfondita del registro di sistema e del file system per cercare voci di registro e file inutili residui?</staticConfirm>
         <learnMoreAboutWizard>Altre info su procedura guidata disinstallazione</learnMoreAboutWizard>
@@ -339,6 +355,7 @@
         <btnNo>No</btnNo>
         <checkDontAskAgain>Ricorda la mia scelta e non chiederlo più (si può modificare in Impostazioni)</checkDontAskAgain>
     </UninstallWizardConfirmation>
+
     <DlgAbout>
         <DlgAboutCaption>Info su Uninstall Tool</DlgAboutCaption>
         <staticWebSite>Sito web</staticWebSite>
@@ -348,6 +365,7 @@
         <staticRegisteredTo>Questo prodotto è registrato a:</staticRegisteredTo>
         <staticChangeKey>Modifica codice licenza</staticChangeKey>
     </DlgAbout>
+
     <UnregDlg>
         <UnregDlgReminder>Avviso sul periodo di prova</UnregDlgReminder>
         <UnregDlgExpired>Periodo di prova scaduto</UnregDlgExpired>
@@ -357,12 +375,14 @@
         <staticDaysLeft>'%d' giorni di prova rimanenti</staticDaysLeft>
         <btnBuyNow>Acquista</btnBuyNow>
     </UnregDlg>
+
     <EnterKeyDlg>
         <EnterKeyDlgCaption>Attivazione di Uninstall Tool</EnterKeyDlgCaption>
         <Title>Inserisci nome e codice riportati nell'email di registrazione:</Title>
         <staticName>Nome:</staticName>
         <staticKey>Codice:</staticKey>
     </EnterKeyDlg>
+
     <Messages>
         <!-- messages related to Uninstaller -->
         <msgUninstallFailed>Disinstallazione non riuscita.\nVuoi rimuovere le voci del programma dal registro ed eliminare i relativi file?</msgUninstallFailed>
@@ -433,12 +453,14 @@
         <msgUninstallingMyself>Vuoi rimuovere le impostazioni di Uninstall Tool e tutti i dati relativi alle installazioni tracciate?</msgUninstallingMyself>
         <msgUnableToCreateFile>Impossibile creare il file:\n%s</msgUnableToCreateFile>
     </Messages>
+
     <Trial>
         <txtUnregisteredBig>VERSIONE NON REGISTRATA</txtUnregisteredBig>
         <msgNotAvailableInTrial>Questa funzione è disponibile solo nella versione registrata.</msgNotAvailableInTrial>
         <msgNotAvailableInTrial2>È possibile salvare i dati relativi ai residui ed eliminarli in seguito usando la funzione di rimozione forzata per l'elemento '%s' nell'elenco.</msgNotAvailableInTrial2>
         <checkDeleteDataLater>Salva ed elimina in futuro i dati relativi ai residui</checkDeleteDataLater>
     </Trial>
+
     <HTMLReport>
         <htmlFiles>File HTML</htmlFiles>
         <allFiles>Tutti i file</allFiles>
@@ -446,6 +468,7 @@
         <installedPrograms>Programmi installati (%s)</installedPrograms>
         <startupPrograms>Esecuzioni automatiche</startupPrograms>
     </HTMLReport>
+
     <Misc>
         <btnOK>OK</btnOK>
         <btnCancel>Annulla</btnCancel>
@@ -465,6 +488,7 @@
         <WindowsUpdatesText>Aggiornamenti di Windows</WindowsUpdatesText>
         <UninstallToolDescription>Disinstallazione completa di programmi. Installazione tracciata programmi. Gestione esecuzioni automatiche</UninstallToolDescription>
     </Misc>
+
     <ShellExtension>
         <InstallWithInstallTracker>Installa e traccia con Install Tracker...</InstallWithInstallTracker>
         <InstallWithInstallTrackerTip>Installa un programma tracciando tutte le modifiche apportate al computer</InstallWithInstallTrackerTip>
@@ -473,6 +497,7 @@
         <uninstallWithUninstallToolFailed>Impossibile rilevare alcuna applicazione in base al collegamento fornito:</uninstallWithUninstallToolFailed>
         <uninstallWithUninstallToolConfirm>Vuoi rimuovere completamente '%s' e tutti i suoi componenti?</uninstallWithUninstallToolConfirm>
     </ShellExtension>
+
     <UnhandledExceptionHandler>
         <!-- note for translators: please leave all %x% place-holders in strings. Use \n symbol for long lines. -->
         <msgTitleTemplate>%app_name% - Eccezione non gestita</msgTitleTemplate>
@@ -481,9 +506,11 @@
         <MailBodyTemplate>Salve Supporto.\n\nHo un problema con '%app_name%'.\nAllegato crash dump.\n(non dimenticare di allegare il file '%dump_file%')\n\nLa mia versione di Windows è %winver% e le azioni compiute quando si è verificato il problema sono... (fornisci di seguito una dettagliata descrizione)</MailBodyTemplate>
         <btnSend>Invia segnalazione (consigliato)</btnSend>
     </UnhandledExceptionHandler>
+
     <Setup>
-        <other_tasks>Altri processi:</other_tasks>
+        <other_tasks>Altre attività:</other_tasks>
         <install_service>Installa servizio tracciamento (funzione 'Installa e traccia')</install_service>
+        <shell_ext>Aggiungi comandi Uninstall Tool al menu contestuale di Windows Explorer</shell_ext>
         <installing_driver>Installazione driver kernel...</installing_driver>
         <ut_initializing>Inizializzazione di 'Uninstall Tool'...</ut_initializing>
         <pin_to_taskbar_text>Icona di 'Uninstall tool' nella barra di sistema</pin_to_taskbar_text>
